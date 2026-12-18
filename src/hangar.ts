@@ -1,7 +1,13 @@
 import "./styles/main.css";
 import rawDataset from "./data/aircraft.json";
+import { fetchStatsSnapshot } from "./api/statsClient";
 import { soundManager } from "./audio/soundManager";
 import { createFooter, createHeader } from "./components/nav";
+import {
+  aggregateAircraftStats,
+  classifyDifficulty,
+  computeAccuracyPct,
+} from "./engine/statsMath";
 import type {
   Aircraft,
   AircraftCategory,
@@ -9,12 +15,21 @@ import type {
   MediaAsset,
   MediaKind,
 } from "./types/game";
+import type { DifficultyTier, MediaStat } from "./types/stats";
 import { clearEl, el, externalLink, svgIcon } from "./utils/dom";
 
 const dataset = rawDataset as unknown as AircraftDataset;
 
 type PreviewFilter = "all" | MediaKind;
 type CategoryFilter = "all" | AircraftCategory;
+type HangarSort = "default" | "hardest" | "easiest" | "most_played";
+
+const SORT_OPTIONS: ReadonlyArray<{ value: HangarSort; label: string }> = [
+  { value: "default", label: "Default (A–Z)" },
+  { value: "hardest", label: "Hardest First" },
+  { value: "easiest", label: "Easiest First" },
+  { value: "most_played", label: "Most Played" },
+];
 
 const CATEGORY_OPTIONS: ReadonlyArray<{ value: CategoryFilter; label: string }> = [
   { value: "all", label: "All Categories" },
@@ -36,8 +51,20 @@ interface HangarState {
   category: CategoryFilter;
   manufacturer: string;
   preview: PreviewFilter;
+  sort: HangarSort;
   creditsFilter: PreviewFilter;
   highlightedId: string | null;
+}
+
+function diffPillLabel(tier: DifficultyTier): string {
+  switch (tier) {
+    case "hard":
+      return "HARD";
+    case "medium":
+      return "MEDIUM";
+    case "easy":
+      return "EASY";
+  }
 }
 
 function buildMediaIndex(media: MediaAsset[]): Map<string, MediaAsset[]> {
@@ -105,12 +132,16 @@ function initHangar(): void {
     category: "all",
     manufacturer: "all",
     preview: "all",
+    sort: "default",
     creditsFilter: "all",
     highlightedId:
       initialHash && initialHash !== "credits" && aircraftById.has(initialHash)
         ? initialHash
         : null,
   };
+
+  let statsAvailable = false;
+  let mediaStats: Record<string, MediaStat> = {};
 
   const header = createHeader({
     active: "hangar",
@@ -170,6 +201,25 @@ function initHangar(): void {
     el("option", { text: "All Manufacturers", attrs: { value: "all" } }),
     ...manufacturers.map((m) =>
       el("option", { text: m, attrs: { value: m } }),
+    ),
+  );
+
+  // Sort select
+  const sortSelect = el(
+    "select",
+    {
+      className:
+        "h-10 px-3 rounded border border-[#2B3542] bg-[#0E1318] text-sm text-[#E6EAEF] focus:outline-none focus:border-[#E5A024] cursor-pointer",
+      attrs: { "aria-label": "Sort aircraft catalog" },
+      on: {
+        change: (ev) => {
+          state.sort = (ev.target as HTMLSelectElement).value as HangarSort;
+          renderGrid();
+        },
+      },
+    },
+    ...SORT_OPTIONS.map((opt) =>
+      el("option", { text: opt.label, attrs: { value: opt.value } }),
     ),
   );
 
@@ -432,6 +482,30 @@ function initHangar(): void {
       text: aircraft.facts.clue,
     });
 
+    // Optional anonymous community recognition rate (only rendered when backend stats exist)
+    let communityRow: HTMLElement | null = null;
+    if (statsAvailable) {
+      const agg = aggregateAircraftStats(aircraft.id, assets, mediaStats);
+      const pct = computeAccuracyPct(agg.attempts, agg.correct);
+      if (agg.attempts >= 1 && pct !== null) {
+        const tier = classifyDifficulty(agg.attempts, agg.correct);
+        communityRow = el(
+          "div",
+          { className: "community-stat mt-2.5" },
+          el("span", {
+            className: "community-stat-meta",
+            text: `Community accuracy: ${pct}% (${agg.attempts.toLocaleString()})`,
+          }),
+          tier
+            ? el("span", {
+                className: `diff-pill diff-pill--${tier}`,
+                text: diffPillLabel(tier),
+              })
+            : null,
+        );
+      }
+    }
+
     const body = el(
       "div",
       { className: "p-4 flex flex-col flex-1" },
@@ -440,6 +514,7 @@ function initHangar(): void {
       specsGrid,
       roleLine,
       clueLine,
+      communityRow,
       attribEl,
     );
 
@@ -485,9 +560,42 @@ function initHangar(): void {
       return true;
     });
 
-    resultsCountEl.textContent = `Showing ${filtered.length} of ${aircraftList.length} aircraft`;
+    const sorted = filtered.slice();
+    if (state.sort !== "default") {
+      const statsCache = new Map<string, MediaStat>();
+      for (const a of sorted) {
+        const assets = mediaByAircraft.get(a.id) ?? [];
+        statsCache.set(a.id, aggregateAircraftStats(a.id, assets, mediaStats));
+      }
 
-    if (filtered.length === 0) {
+      sorted.sort((a, b) => {
+        const sa = statsCache.get(a.id) ?? { attempts: 0, correct: 0 };
+        const sb = statsCache.get(b.id) ?? { attempts: 0, correct: 0 };
+        const aRated = sa.attempts > 0;
+        const bRated = sb.attempts > 0;
+
+        // Always keep unrated aircraft cleanly at the bottom
+        if (aRated !== bRated) return aRated ? -1 : 1;
+        if (!aRated && !bRated) return a.model.localeCompare(b.model);
+
+        if (state.sort === "most_played") {
+          if (sb.attempts !== sa.attempts) return sb.attempts - sa.attempts;
+          return a.model.localeCompare(b.model);
+        }
+
+        const accA = sa.correct / sa.attempts;
+        const accB = sb.correct / sb.attempts;
+        if (accA !== accB) {
+          return state.sort === "hardest" ? accA - accB : accB - accA;
+        }
+        if (sb.attempts !== sa.attempts) return sb.attempts - sa.attempts;
+        return a.model.localeCompare(b.model);
+      });
+    }
+
+    resultsCountEl.textContent = `Showing ${sorted.length} of ${aircraftList.length} aircraft`;
+
+    if (sorted.length === 0) {
       gridContainer.appendChild(
         el(
           "div",
@@ -510,8 +618,10 @@ function initHangar(): void {
                 state.category = "all";
                 state.manufacturer = "all";
                 state.preview = "all";
+                state.sort = "default";
                 searchInput.value = "";
                 mfrSelect.value = "all";
+                sortSelect.value = "default";
                 renderFilterBars();
                 renderGrid();
               },
@@ -522,7 +632,7 @@ function initHangar(): void {
       return;
     }
 
-    for (const aircraft of filtered) {
+    for (const aircraft of sorted) {
       const assets = mediaByAircraft.get(aircraft.id) ?? [];
       if (assets.length === 0) continue;
       gridContainer.appendChild(buildAircraftCard(aircraft, assets));
@@ -753,6 +863,7 @@ function initHangar(): void {
       { className: "flex flex-col sm:flex-row gap-3" },
       searchWrapper,
       mfrSelect,
+      sortSelect,
       el("a", {
         className:
           "h-10 px-3 rounded border border-[#2B3542] bg-[#1D2530] text-xs font-mono uppercase tracking-wider text-[#8E9BA8] hover:text-[#E6EAEF] hover:border-[#3E4C5E] inline-flex items-center justify-center shrink-0",
@@ -879,6 +990,14 @@ function initHangar(): void {
   renderGrid();
   renderCreditsFilterBar();
   renderCreditsTable();
+
+  // Fetch anonymous community stats silently so Hangar degrades cleanly without backend
+  void fetchStatsSnapshot().then((snap) => {
+    if (!snap) return;
+    statsAvailable = true;
+    mediaStats = snap.media;
+    renderGrid();
+  });
 
   // Scroll to deep-linked aircraft or #credits
   if (initialHash) {

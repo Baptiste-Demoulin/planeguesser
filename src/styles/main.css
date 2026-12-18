@@ -901,6 +901,157 @@
     padding: 0.5rem;
   }
 
+  /* Anonymous Community Stats & Difficulty Pills */
+  .community-stat {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.375rem 0.625rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border-subtle);
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+  }
+
+  .community-stat-meta {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.375rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-secondary);
+  }
+
+  .diff-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.125rem 0.4375rem;
+    border-radius: 3px;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-surface);
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.4;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .diff-pill--hard {
+    background-color: var(--status-err-bg);
+    border-color: var(--status-err);
+    color: var(--status-err);
+  }
+
+  .diff-pill--medium {
+    background-color: var(--accent-amber-bg);
+    border-color: var(--accent-amber);
+    color: var(--accent-amber);
+  }
+
+  .diff-pill--easy {
+    background-color: var(--status-ok-bg);
+    border-color: var(--status-ok);
+    color: var(--status-ok);
+  }
+
+  /* Daily Community Comparison & 11-Column Flat Distribution Chart */
+  .daily-community-panel {
+    padding: 1rem;
+    background-color: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .daily-community-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+  }
+
+  .daily-dist-chart {
+    display: grid;
+    grid-template-columns: repeat(11, minmax(0, 1fr));
+    align-items: end;
+    gap: 0.25rem;
+    padding-top: 0.5rem;
+  }
+
+  @media (min-width: 540px) {
+    .daily-dist-chart {
+      gap: 0.375rem;
+    }
+  }
+
+  .daily-dist-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.25rem;
+    min-width: 0;
+  }
+
+  .daily-dist-bar-wrap {
+    width: 100%;
+    height: 6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    border-bottom: 1px solid var(--border-subtle);
+    padding-bottom: 1px;
+  }
+
+  .daily-dist-bar {
+    width: 100%;
+    min-height: 2px;
+    border-radius: 2px 2px 0 0;
+    background-color: var(--border-strong);
+    transition: height 180ms ease;
+  }
+
+  .daily-dist-bar.is-user {
+    background-color: var(--accent-amber);
+  }
+
+  .daily-dist-count {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-muted);
+    line-height: 1.2;
+  }
+
+  .daily-dist-count.is-user {
+    color: var(--accent-amber);
+    font-weight: 600;
+  }
+
+  .daily-dist-label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-secondary);
+    line-height: 1.2;
+  }
+
+  .daily-dist-label.is-user {
+    color: var(--accent-amber);
+    font-weight: 700;
+  }
+
   /* Legal & Policy Document Styling */
   .prose-efb {
     color: var(--text-secondary);

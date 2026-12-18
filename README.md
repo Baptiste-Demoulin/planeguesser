@@ -31,6 +31,34 @@ npm run dev
 | `npm run review:media` | Launch local media review app at `http://127.0.0.1:4321` |
 | `npm run prune:media` | Remove media marked `incorrect` and blacklist their source URLs |
 | `npm run fetch:media` | Fetch & process Wikimedia Commons aircraft media into WebP |
+| `npm run db:migrate:local` | Apply Cloudflare D1 SQL migrations locally (`.wrangler/`) |
+| `npm run dev:cf` | Build `dist/` and run Cloudflare Pages Functions + local D1 on port `8788` |
+
+## Anonymous Global Stats (Cloudflare D1)
+
+Planeguesser optionally tracks strictly anonymous aggregate counters (per-image attempt/correct totals and daily score buckets — zero IPs, cookies, user IDs, or personal data) via Cloudflare Pages Functions (`functions/api/*`) backed by a Cloudflare D1 database (`DB`).
+
+### Local Testing
+
+```bash
+npm run db:migrate:local
+npm run dev:cf
+```
+
+Then open `http://localhost:8788` to test the full app with live local D1 statistics. Local SQLite state lives under `.wrangler/` (git-ignored).
+
+### Production D1 Setup (Cloudflare Pages)
+
+1. Create the production D1 database:
+   ```bash
+   npx wrangler d1 create planeguesser-stats
+   ```
+2. Replace the placeholder `database_id` in `wrangler.jsonc` with the UUID returned by Wrangler.
+3. Apply the SQL migrations to the remote database:
+   ```bash
+   npx wrangler d1 migrations apply planeguesser-stats --remote
+   ```
+4. In the Cloudflare Pages dashboard (**Settings → Functions → D1 database bindings**), bind variable name **`DB`** to `planeguesser-stats` for Production (and Preview if desired).
 
 ## Optional Display Ads
 

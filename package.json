@@ -13,19 +13,23 @@
     "fetch:media": "node scripts/fetch-media.mjs",
     "validate:data": "node scripts/validate-data.mjs",
     "review:media": "node scripts/review-media.mjs",
-    "prune:media": "node scripts/prune-rejected.mjs"
+    "prune:media": "node scripts/prune-rejected.mjs",
+    "db:migrate:local": "wrangler d1 migrations apply planeguesser-stats --local",
+    "dev:cf": "npm run build && wrangler pages dev dist --port 8788"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.2.5",
     "@fontsource/ibm-plex-sans": "^5.2.5"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261216.1",
     "@tailwindcss/vite": "^4.1.0",
     "@types/node": "^22.14.0",
     "sharp": "^0.33.5",
     "tailwindcss": "^4.1.0",
     "typescript": "^5.8.2",
     "vite": "^6.2.0",
-    "vitest": "^3.1.0"
+    "vitest": "^3.1.0",
+    "wrangler": "^4.176.0"
   }
 }

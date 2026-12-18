@@ -101,6 +101,7 @@ export interface DailyState {
   correctCount: number;
   missed: MissedItem[];
   completed: boolean;
+  reported?: boolean;
 }
 
 export interface DailyStreak {

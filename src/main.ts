@@ -1,5 +1,10 @@
 import "./styles/main.css";
 import rawDataset from "./data/aircraft.json";
+import {
+  fetchStatsSnapshot,
+  reportAnswer,
+  reportDailyScore,
+} from "./api/statsClient";
 import { soundManager } from "./audio/soundManager";
 import { mountAdaptiveAds } from "./components/adBanner";
 import { createFooter, createHeader } from "./components/nav";
@@ -17,6 +22,12 @@ import {
   getYesterdayUtcString,
 } from "./engine/prng";
 import { formatDailyShareText, getDailyQuip } from "./engine/scoring";
+import {
+  classifyDifficulty,
+  computeAccuracyPct,
+  computeDailyAverage,
+  computeDailyComparison,
+} from "./engine/statsMath";
 import {
   loadDailyState,
   loadDailyStreak,
@@ -37,6 +48,12 @@ import type {
   MediaFilter,
   MissedItem,
 } from "./types/game";
+import type {
+  DailyStatSummary,
+  DifficultyTier,
+  MediaStat,
+  StatsSnapshot,
+} from "./types/stats";
 import { clearEl, el, externalLink, svgIcon } from "./utils/dom";
 
 const dataset = rawDataset as unknown as AircraftDataset;
@@ -183,6 +200,134 @@ function preloadImage(src: string | undefined): void {
   img.src = src;
 }
 
+function diffPillLabel(tier: DifficultyTier): string {
+  switch (tier) {
+    case "hard":
+      return "HARD";
+    case "medium":
+      return "MEDIUM";
+    case "easy":
+      return "EASY";
+  }
+}
+
+function buildCommunityAccuracyRow(stat: MediaStat): HTMLElement | null {
+  const pct = computeAccuracyPct(stat.attempts, stat.correct);
+  if (pct === null) return null;
+
+  const tier = classifyDifficulty(stat.attempts, stat.correct);
+  const answerWord = stat.attempts === 1 ? "answer" : "answers";
+
+  const meta = el("span", {
+    className: "community-stat-meta",
+    text: `Community: ${pct}% correct (${stat.attempts.toLocaleString()} ${answerWord})`,
+  });
+
+  const pill = tier
+    ? el("span", {
+        className: `diff-pill diff-pill--${tier}`,
+        text: diffPillLabel(tier),
+      })
+    : null;
+
+  return el("div", { className: "community-stat" }, meta, pill);
+}
+
+function buildDailyCommunityPanel(
+  daily: DailyStatSummary,
+  userScore: number,
+): HTMLElement | null {
+  if (daily.completions < 1) return null;
+  const avg = computeDailyAverage(daily);
+  const comparison = computeDailyComparison(daily, userScore);
+  if (avg === null || comparison === null) return null;
+
+  const clampedUserScore = Math.max(0, Math.min(10, Math.round(userScore)));
+  const pilotWord = daily.completions === 1 ? "PILOT" : "PILOTS";
+
+  const summaryMetrics = el(
+    "div",
+    { className: "flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs" },
+    el("span", {
+      className: "text-accent-amber font-semibold",
+      text: `GLOBAL AVG ${avg.toFixed(1)}/10`,
+    }),
+    daily.completions >= 2
+      ? el("span", {
+          className: "text-text-primary",
+          text: `BETTER THAN ${comparison.beatPct}%`,
+        })
+      : null,
+  );
+
+  const pilotCountEl = el("span", {
+    className: "font-mono text-[11px] text-text-secondary",
+    text: `${daily.completions.toLocaleString()} ${pilotWord} TODAY`,
+  });
+
+  const maxBucket = Math.max(1, ...daily.buckets);
+  const chart = el("div", {
+    className: "daily-dist-chart",
+    attrs: {
+      role: "img",
+      "aria-label": `Global Daily score distribution for ${daily.completions} ${pilotWord.toLowerCase()}, average ${avg.toFixed(1)} out of 10`,
+    },
+  });
+
+  for (let score = 0; score <= 10; score += 1) {
+    const count = daily.buckets[score] ?? 0;
+    const isUser = score === clampedUserScore;
+    const heightPct =
+      count > 0 ? Math.max(10, Math.round((count / maxBucket) * 100)) : 0;
+
+    const bar = el("div", {
+      className: isUser ? "daily-dist-bar is-user" : "daily-dist-bar",
+    });
+    bar.style.height = `${heightPct}%`;
+
+    const countEl = el("span", {
+      className: isUser ? "daily-dist-count is-user" : "daily-dist-count",
+      text: count > 0 ? String(count) : "",
+    });
+
+    const labelEl = el("span", {
+      className: isUser ? "daily-dist-label is-user" : "daily-dist-label",
+      text: String(score),
+    });
+
+    const col = el(
+      "div",
+      {
+        className: "daily-dist-col",
+        title: `${score}/10: ${count} ${count === 1 ? "pilot" : "pilots"}${isUser ? " (Your score)" : ""}`,
+      },
+      el("div", { className: "daily-dist-bar-wrap" }, countEl, bar),
+      labelEl,
+    );
+
+    chart.appendChild(col);
+  }
+
+  return el(
+    "section",
+    {
+      className: "daily-community-panel mt-5",
+      attrs: { "aria-label": "Global Daily Comparison" },
+    },
+    el("div", {
+      className: "efb-label",
+      text: "Global Daily Comparison",
+    }),
+    el(
+      "div",
+      { className: "daily-community-summary" },
+      summaryMetrics,
+      pilotCountEl,
+    ),
+    chart,
+  );
+}
+
 function initGameApp(): void {
   const root = document.getElementById("app");
   if (!root) return;
@@ -202,6 +347,69 @@ function initGameApp(): void {
   let lastAnswerViaPointer = false;
   let hoverLocked = false;
   let removeHoverUnlockListener: (() => void) | null = null;
+
+  // Anonymous aggregate stats cache (degrades silently when /api/stats is unavailable)
+  let statsAvailable = false;
+  const statsSnapshot: StatsSnapshot = { media: {}, daily: null };
+  const dailyReportInFlight = new Set<string>();
+  let liveCommunityHost: HTMLElement | null = null;
+  let liveCommunityMediaId: string | null = null;
+  let liveDailyCommunityHost: HTMLElement | null = null;
+  let liveDailyCommunityDate: string | null = null;
+  let liveDailyCommunityScore = 0;
+
+  function renderLiveCommunityHost(): void {
+    if (!liveCommunityHost || !liveCommunityMediaId) return;
+    clearEl(liveCommunityHost);
+    if (!statsAvailable) return;
+    const stat = statsSnapshot.media[liveCommunityMediaId];
+    if (!stat || stat.attempts < 1) return;
+    const row = buildCommunityAccuracyRow(stat);
+    if (row) {
+      liveCommunityHost.appendChild(row);
+    }
+  }
+
+  function renderLiveDailyCommunityHost(): void {
+    if (!liveDailyCommunityHost || !liveDailyCommunityDate) return;
+    clearEl(liveDailyCommunityHost);
+    if (!statsAvailable || !statsSnapshot.daily) return;
+    if (statsSnapshot.daily.day !== liveDailyCommunityDate) return;
+    if (statsSnapshot.daily.completions < 1) return;
+    const panel = buildDailyCommunityPanel(
+      statsSnapshot.daily,
+      liveDailyCommunityScore,
+    );
+    if (panel) {
+      liveDailyCommunityHost.appendChild(panel);
+    }
+  }
+
+  // Fetch initial anonymous stats in background without blocking UI
+  void fetchStatsSnapshot(getTodayUtcString()).then((snap) => {
+    if (!snap) return;
+    statsAvailable = true;
+    for (const [id, remoteStat] of Object.entries(snap.media)) {
+      const existing = statsSnapshot.media[id];
+      if (!existing || remoteStat.attempts >= existing.attempts) {
+        statsSnapshot.media[id] = remoteStat;
+      }
+    }
+    if (snap.daily) {
+      if (
+        !statsSnapshot.daily ||
+        statsSnapshot.daily.day !== snap.daily.day ||
+        snap.daily.completions >= statsSnapshot.daily.completions
+      ) {
+        statsSnapshot.daily = snap.daily;
+      }
+    }
+    if (currentScreen === "game") {
+      renderLiveCommunityHost();
+    } else if (currentScreen === "recap") {
+      renderLiveDailyCommunityHost();
+    }
+  });
 
   // Timer handles (always cleared centrally to prevent race conditions)
   let timedIntervalId: number | null = null;
@@ -1208,19 +1416,73 @@ function initGameApp(): void {
       if (res.isNewRecord) session.isNewRecord = true;
     }
 
+    // Optimistically update local media stats if backend is already confirmed live,
+    // and always fire anonymous POST /api/stats/answer asynchronously.
+    const mediaId = current.media.id;
+    if (statsAvailable) {
+      const prev = statsSnapshot.media[mediaId] ?? { attempts: 0, correct: 0 };
+      statsSnapshot.media[mediaId] = {
+        attempts: prev.attempts + 1,
+        correct: prev.correct + (isCorrect ? 1 : 0),
+      };
+    }
+
+    void reportAnswer(mediaId, isCorrect).then((serverStat) => {
+      if (!serverStat) return;
+      statsAvailable = true;
+      statsSnapshot.media[mediaId] = serverStat;
+      if (
+        currentScreen === "game" &&
+        session?.answered &&
+        liveCommunityMediaId === mediaId
+      ) {
+        renderLiveCommunityHost();
+      }
+    });
+
     // Save Daily Challenge state after every round
     if (session.mode === "daily") {
       const completed = session.deckIndex + 1 >= session.deck.length;
+      const existingDaily = loadDailyState(session.dailyDate);
+      const alreadyReported = Boolean(existingDaily?.reported);
+      const dailyDate = session.dailyDate;
+      const finalScore = session.correctCount;
+
       const dailySnapshot: DailyState = {
-        date: session.dailyDate,
+        date: dailyDate,
         answers: session.answers.slice(),
-        correctCount: session.correctCount,
+        correctCount: finalScore,
         missed: session.missed.slice(),
         completed,
+        reported: alreadyReported,
       };
       saveDailyState(dailySnapshot);
+
       if (completed) {
-        recordDailyCompletion(session.dailyDate, getYesterdayUtcString());
+        recordDailyCompletion(dailyDate, getYesterdayUtcString());
+
+        if (!alreadyReported && !dailyReportInFlight.has(dailyDate)) {
+          dailyReportInFlight.add(dailyDate);
+          void reportDailyScore(dailyDate, finalScore)
+            .then((summary) => {
+              if (!summary) return;
+              statsAvailable = true;
+              statsSnapshot.daily = summary;
+              const latest = loadDailyState(dailyDate);
+              if (latest) {
+                saveDailyState({ ...latest, reported: true });
+              }
+              if (
+                currentScreen === "recap" &&
+                liveDailyCommunityDate === dailyDate
+              ) {
+                renderLiveDailyCommunityHost();
+              }
+            })
+            .finally(() => {
+              dailyReportInFlight.delete(dailyDate);
+            });
+        }
       }
     }
 
@@ -1602,6 +1864,8 @@ function initGameApp(): void {
     }
 
     // Post-Answer Mini-Card + Next Button
+    liveCommunityHost = null;
+    liveCommunityMediaId = null;
     let postAnswerSection: HTMLElement | null = null;
     if (activeSession.answered) {
       const wasCorrect = activeSession.selectedAnswer === correctAnswer;
@@ -1641,6 +1905,11 @@ function initGameApp(): void {
         `${mediaPrefix}: ${current.media.author} · ${current.media.license}`,
         "text-[11px] font-mono text-text-muted hover:text-accent-blue hover:underline truncate",
       );
+
+      const communityHost = el("div");
+      liveCommunityHost = communityHost;
+      liveCommunityMediaId = current.media.id;
+      renderLiveCommunityHost();
 
       postAnswerSection = el(
         "section",
@@ -1684,6 +1953,7 @@ function initGameApp(): void {
             "text-xs sm:text-sm text-text-secondary leading-relaxed border-t border-border-subtle pt-2.5",
           text: ac.facts.clue,
         }),
+        communityHost,
         el(
           "div",
           {
@@ -1964,6 +2234,18 @@ function initGameApp(): void {
       }),
     );
 
+    // Daily Community Comparison container (populates live when /api/stats is active)
+    liveDailyCommunityHost = null;
+    liveDailyCommunityDate = null;
+    let dailyCommunityHost: HTMLElement | null = null;
+    if (s.mode === "daily") {
+      dailyCommunityHost = el("div");
+      liveDailyCommunityHost = dailyCommunityHost;
+      liveDailyCommunityDate = s.dailyDate;
+      liveDailyCommunityScore = s.correctCount;
+      renderLiveDailyCommunityHost();
+    }
+
     const summaryCard = el(
       "section",
       { className: "efb-panel p-5 sm:p-6" },
@@ -1977,6 +2259,7 @@ function initGameApp(): void {
         text: subtitleText,
       }),
       recapStats,
+      dailyCommunityHost,
       dailyShareBlock,
       actionsRow,
     );
@@ -2096,12 +2379,20 @@ function initGameApp(): void {
     clearEl(mainCol);
     if (currentScreen === "start") {
       clearAllTimers();
+      liveCommunityHost = null;
+      liveCommunityMediaId = null;
+      liveDailyCommunityHost = null;
+      liveDailyCommunityDate = null;
       mainCol.appendChild(renderStartScreen());
     } else if (currentScreen === "game") {
       clearCountdownTimer();
+      liveDailyCommunityHost = null;
+      liveDailyCommunityDate = null;
       mainCol.appendChild(renderGameScreen());
     } else {
       clearGameTimers();
+      liveCommunityHost = null;
+      liveCommunityMediaId = null;
       mainCol.appendChild(renderRecapScreen());
     }
   }

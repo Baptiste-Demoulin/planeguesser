@@ -203,13 +203,17 @@ export function loadDailyState(
   const storedCorrect = toNonNegativeInt(parsed.correctCount, computedCorrect);
   const correctCount = Math.min(answers.length, storedCorrect);
 
-  return {
+  const result: DailyState = {
     date: parsed.date,
     answers,
     correctCount,
     missed,
     completed: parsed.completed,
   };
+  if (typeof parsed.reported === "boolean") {
+    result.reported = parsed.reported;
+  }
+  return result;
 }
 
 export function saveDailyState(state: DailyState, storage?: StorageLike | null): boolean {
@@ -231,6 +235,7 @@ export function saveDailyState(state: DailyState, storage?: StorageLike | null):
       manufacturer: entry.manufacturer,
     })),
     completed: Boolean(state.completed),
+    ...(typeof state.reported === "boolean" ? { reported: state.reported } : {}),
   };
   return safeWriteRaw(STORAGE_KEYS.dailyState, JSON.stringify(sanitized), storage);
 }
