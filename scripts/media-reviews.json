@@ -2206,5 +2206,1223 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Bottisham_Four%22_-_Four_P-51_Mustangs_fighters_in_flight.jpg",
     "aircraftId": "p-51-mustang",
     "reviewedAt": "2026-12-18T03:11:33.309Z"
+  },
+  "i_057_27c73925": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grumman_F-14_Tomcat.png",
+    "aircraftId": "grumman-f-14-tomcat",
+    "reviewedAt": "2026-12-18T20:45:34.834Z"
+  },
+  "i_058_a1c7f58e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_UV-18A_Twin_Otter_3-view_line_drawing.png",
+    "aircraftId": "dhc-6-twin-otter",
+    "reviewedAt": "2026-12-18T20:45:40.288Z"
+  },
+  "i_059_0b0bc8dd": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sud_Aviation_SE_210_Caravelle_v1.0.png",
+    "aircraftId": "sud-aviation-caravelle",
+    "reviewedAt": "2026-12-18T20:45:47.731Z"
+  },
+  "i_060_5cb55903": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lockheed_C-5_Galaxy_3-view_line_drawing.jpg",
+    "aircraftId": "lockheed-c-5-galaxy",
+    "reviewedAt": "2026-12-18T20:45:50.751Z"
+  },
+  "i_061_1fa9ad48": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rockwell_B-1B_Lancer_3-view_line_drawing.png",
+    "aircraftId": "rockwell-b-1-lancer",
+    "reviewedAt": "2026-12-18T20:45:52.471Z"
+  },
+  "i_062_2f6febe9": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikoyan_MiG-29_3-view_line_drawing.png",
+    "aircraftId": "mikoyan-mig-29",
+    "reviewedAt": "2026-12-18T20:45:53.454Z"
+  },
+  "i_063_981276d3": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-27_3-view_line_drawing.svg",
+    "aircraftId": "sukhoi-su-27",
+    "reviewedAt": "2026-12-18T20:45:54.238Z"
+  },
+  "i_064_e156ec0d": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_F-4E_Phantom_II_3-view_line_drawing.svg",
+    "aircraftId": "mcdonnell-douglas-f-4-phantom",
+    "reviewedAt": "2026-12-18T20:45:55.321Z"
+  },
+  "i_065_fac226d2": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_B-17G_Flying_Fortress_3-view_line_drawing.svg",
+    "aircraftId": "boeing-b-17-flying-fortress",
+    "reviewedAt": "2026-12-18T20:45:57.728Z"
+  },
+  "p_403_44c72ea0": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Airbus_A220-100_N102DU_after_take_off_Boston_Feb_2025.jpg",
+    "aircraftId": "airbus-a220-100",
+    "reviewedAt": "2026-12-18T20:45:59.513Z"
+  },
+  "p_404_c99cd1a4": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A220-100_%E2%80%98N126DU_-_8126%E2%80%99_Delta_Air_Lines.jpg",
+    "aircraftId": "airbus-a220-100",
+    "reviewedAt": "2026-12-18T20:46:00.471Z"
+  },
+  "p_405_ae238317": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_ITA_Airways_A220-100_(I-ADVC)_at_London_City_Airport,_2024.jpg",
+    "aircraftId": "airbus-a220-100",
+    "reviewedAt": "2026-12-18T20:46:02.130Z"
+  },
+  "p_406_fb6b9be3": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Canada_A220-300_C-GNBN_@YYZ.jpg",
+    "aircraftId": "airbus-a220-300",
+    "reviewedAt": "2026-12-18T20:46:02.808Z"
+  },
+  "p_407_a2a0345f": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuwait_Airways_Airbus_A300-600_9K-AMA_Taxying_to_Runway_(7515143528).jpg",
+    "aircraftId": "airbus-a300-600",
+    "reviewedAt": "2026-12-18T20:46:03.601Z"
+  },
+  "p_408_d7304e84": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Express_(FedEx),_Airbus_A300-600,_N659FE_-_SEA_(19102731164).jpg",
+    "aircraftId": "airbus-a300-600",
+    "reviewedAt": "2026-12-18T20:46:04.389Z"
+  },
+  "p_409_00b36ef6": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:German_Air_Force_A310-300_10%2B21.jpg",
+    "aircraftId": "airbus-a310",
+    "reviewedAt": "2026-12-18T20:46:05.496Z"
+  },
+  "p_410_31a3b4ce": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luftwaffe_Airbus_A310-304;_10%2B21@CGN;20.05.2008_510bs_(4311282576).jpg",
+    "aircraftId": "airbus-a310",
+    "reviewedAt": "2026-12-18T20:46:06.254Z"
+  },
+  "p_414_9df993b7": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AIB_A330_F-WWCB_18jun14_LFBO.jpg",
+    "aircraftId": "airbus-a330-200",
+    "reviewedAt": "2026-12-18T20:46:19.409Z"
+  },
+  "p_415_eeeb801a": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A330-203.jpg",
+    "aircraftId": "airbus-a330-200",
+    "reviewedAt": "2026-12-18T20:46:21.011Z"
+  },
+  "p_417_de2db005": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroflot_Airbus_A330-300_taking_off_at_NRT.jpg",
+    "aircraftId": "airbus-a330-300",
+    "reviewedAt": "2026-12-18T20:46:25.840Z"
+  },
+  "p_418_04bcc912": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Berlin_A330_Tegel_2008.jpg",
+    "aircraftId": "airbus-a330-300",
+    "reviewedAt": "2026-12-18T20:46:31.067Z"
+  },
+  "p_420_f5d07c1b": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A330_(N436DX)_Taxiing_in_Boston,_March_2026.jpg",
+    "aircraftId": "airbus-a330-900neo",
+    "reviewedAt": "2026-12-18T20:46:36.158Z"
+  },
+  "p_421_004fcddf": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ken_H._SWR_A340-300_take_off_from_R-W16R(2)._(7643407994).jpg",
+    "aircraftId": "airbus-a340-300",
+    "reviewedAt": "2026-12-18T20:46:37.987Z"
+  },
+  "p_422_c7fb6662": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A340-300_of_Aseman_Airlines.jpg",
+    "aircraftId": "airbus-a340-300",
+    "reviewedAt": "2026-12-18T20:46:39.430Z"
+  },
+  "p_423_09d8934a": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ken_H._SWR_A340-300_take_off_from_R-W16R(3)._(7643408306).jpg",
+    "aircraftId": "airbus-a340-300",
+    "reviewedAt": "2026-12-18T20:46:40.171Z"
+  },
+  "p_424_77b26d94": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirbusA340_farnborough2006.JPG",
+    "aircraftId": "airbus-a340-600",
+    "reviewedAt": "2026-12-18T20:46:42.817Z"
+  },
+  "p_425_fbf389dd": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iberia_Airbus_A340-642_EC-JFX_London_Heathrow_Airport.jpg",
+    "aircraftId": "airbus-a340-600",
+    "reviewedAt": "2026-12-18T20:46:43.948Z"
+  },
+  "p_426_0ca7292a": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lufthansa_Airbus_A340-600_D-AIHW_MD1.jpg",
+    "aircraftId": "airbus-a340-600",
+    "reviewedAt": "2026-12-18T20:46:45.090Z"
+  },
+  "p_427_bf53acb0": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_F-WWCF_MSN002_ILA_Berlin_2016_17.jpg",
+    "aircraftId": "airbus-a350-900",
+    "reviewedAt": "2026-12-18T20:46:45.921Z"
+  },
+  "p_428_bade3024": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scandinavian_Airbus_A350-900_SE-RSD_MD1.jpg",
+    "aircraftId": "airbus-a350-900",
+    "reviewedAt": "2026-12-18T20:46:46.599Z"
+  },
+  "p_429_8b3a1457": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Cara%C3%AFbes_F-HTOO_A350-1000.jpg",
+    "aircraftId": "airbus-a350-1000",
+    "reviewedAt": "2026-12-18T20:46:47.962Z"
+  },
+  "p_430_12e25653": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virgin_Atlantic_Airbus_A350-1041XWB_G-VLUX_(Red_Velvet)_approaching_JFK_Airport.jpg",
+    "aircraftId": "airbus-a350-1000",
+    "reviewedAt": "2026-12-18T20:46:48.523Z"
+  },
+  "p_431_ddc66942": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_France_A380_F-HPJA.jpg",
+    "aircraftId": "airbus-a380-800",
+    "reviewedAt": "2026-12-18T20:46:48.987Z"
+  },
+  "p_434_3388f15f": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_707_(7159414757).jpg",
+    "aircraftId": "boeing-707",
+    "reviewedAt": "2026-12-18T20:46:57.809Z"
+  },
+  "p_435_8beab551": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_717-200_Volotea_Airlines_(VOE)_EI-EXI_-_MSN_55174_5124_(9742084622).jpg",
+    "aircraftId": "boeing-717",
+    "reviewedAt": "2026-12-18T20:46:58.659Z"
+  },
+  "p_436_1e333d71": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Boeing_717-200_departing_ATL_runway_26L.jpg",
+    "aircraftId": "boeing-717",
+    "reviewedAt": "2026-12-18T20:46:59.704Z"
+  },
+  "p_437_1499bfa9": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_727-200_Advanced_Champion_LAX.jpg",
+    "aircraftId": "boeing-727",
+    "reviewedAt": "2026-12-18T20:47:03.027Z"
+  },
+  "p_438_760baf0b": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DHL_Boeing_727-200(F)_at_Sim%C3%B3n_Bol%C3%ADvar_International_Airport,_Caracas.jpg",
+    "aircraftId": "boeing-727",
+    "reviewedAt": "2026-12-18T20:47:07.554Z"
+  },
+  "p_439_e663f5ec": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:N727US_Boeing_727-223_Advanced_of_USAJet.jpg",
+    "aircraftId": "boeing-727",
+    "reviewedAt": "2026-12-18T20:47:08.477Z"
+  },
+  "p_440_6e5fd3e8": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EX-076_Boeing_737_Ex_--_Saudi_Arabian_(7691695378).jpg",
+    "aircraftId": "boeing-737-200",
+    "reviewedAt": "2026-12-18T20:47:12.148Z"
+  },
+  "p_441_b6d4d80e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-200,_Museum_Angkut,_Batu,_Indonesia,_2017-10-01.jpg",
+    "aircraftId": "boeing-737-200",
+    "reviewedAt": "2026-12-18T20:47:20.440Z"
+  },
+  "p_442_00c716fa": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maritime_Investment_%26_Shipping_Boeing_737-2S9_(VR-BKO_618_21957)_(8011342335).jpg",
+    "aircraftId": "boeing-737-200",
+    "reviewedAt": "2026-12-18T20:47:21.712Z"
+  },
+  "p_443_760ed4bc": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_B737-4Q8_(N760AS)_taking_off_from_Vancouver_International_Airport.jpg",
+    "aircraftId": "boeing-737-400",
+    "reviewedAt": "2026-12-18T20:47:26.038Z"
+  },
+  "p_444_eaa38769": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines,_Boeing_737-490,_N788AS_-_SEA_(17647233054).jpg",
+    "aircraftId": "boeing-737-400",
+    "reviewedAt": "2026-12-18T20:47:27.318Z"
+  },
+  "p_445_e7745c91": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olympic.b737-400.sx-bkh.arp.jpg",
+    "aircraftId": "boeing-737-400",
+    "reviewedAt": "2026-12-18T20:47:28.231Z"
+  },
+  "p_447_c3bfafe3": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737_MAX_8_%E2%80%98TC-LCA%E2%80%99_Turkish_Airlines.jpg",
+    "aircraftId": "boeing-737-max-8",
+    "reviewedAt": "2026-12-18T20:47:30.454Z"
+  },
+  "p_448_e88298be": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southwest_Airlines_737_MAX_8_N8747Q_@IND.jpg",
+    "aircraftId": "boeing-737-max-8",
+    "reviewedAt": "2026-12-18T20:47:31.366Z"
+  },
+  "p_449_96b31557": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copa_Airlines_Boeing_737_MAX_9_HP-9903CMP_taxiing_at_JFK_Airport.jpg",
+    "aircraftId": "boeing-737-max-9",
+    "reviewedAt": "2026-12-18T20:47:32.200Z"
+  },
+  "p_450_e8dcd6e2": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_737_Max_9.jpg",
+    "aircraftId": "boeing-737-max-9",
+    "reviewedAt": "2026-12-18T20:47:32.829Z"
+  },
+  "p_451_e2cfbf8e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aer_Lingus_747,_Dublin,_February_1993.jpg",
+    "aircraftId": "boeing-747-100",
+    "reviewedAt": "2026-12-18T20:47:33.870Z"
+  },
+  "p_453_702fac62": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corsair_charter_(50793251836).jpg",
+    "aircraftId": "boeing-747-400",
+    "reviewedAt": "2026-12-18T20:47:40.129Z"
+  },
+  "p_454_d221ba62": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:D-ABYA_AIRCRAFT_Boeing_747-830_1d.jpg",
+    "aircraftId": "boeing-747-8i",
+    "reviewedAt": "2026-12-18T20:47:41.617Z"
+  },
+  "p_455_7e2020cf": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dual_Atlas_Air_On_Runway_27.jpg",
+    "aircraftId": "boeing-747-8f",
+    "reviewedAt": "2026-12-18T20:47:43.423Z"
+  },
+  "p_456_5d9b3803": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirBridgeCargo_Boeing_747-8F_(VQ-BBP)_take_off_from_Krasnoyarsk_airport_(KJA_-_UNKL)_2020.04.23.jpg",
+    "aircraftId": "boeing-747-8f",
+    "reviewedAt": "2026-12-18T20:47:44.097Z"
+  },
+  "p_458_b7147ec6": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_767_(Forca_Aerea_Brasileira)_Rafael_Luiz_(28938052151).jpg",
+    "aircraftId": "boeing-767-300",
+    "reviewedAt": "2026-12-18T20:47:46.245Z"
+  },
+  "p_461_91e9e745": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Boeing_777-300ER_(8521993883).jpg",
+    "aircraftId": "boeing-777-300er",
+    "reviewedAt": "2026-12-18T20:47:51.753Z"
+  },
+  "p_463_55968d13": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_Everett_Factory_-_777X_fuselages.jpg",
+    "aircraftId": "boeing-777-9",
+    "reviewedAt": "2026-12-18T20:47:59.641Z"
+  },
+  "p_465_26f262b4": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:N779XX_B777-9,_Boeing,_Boeing_Field_09-15-26.jpg",
+    "aircraftId": "boeing-777-9",
+    "reviewedAt": "2026-12-18T20:48:02.421Z"
+  },
+  "p_467_82c60fc7": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Boeing_787_9V-SCH_Perth_2021_(02).jpg",
+    "aircraftId": "boeing-787-10",
+    "reviewedAt": "2026-12-18T20:48:05.317Z"
+  },
+  "p_468_315e4f61": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:N13013_(55048976141).jpg",
+    "aircraftId": "boeing-787-10",
+    "reviewedAt": "2026-12-18T20:48:05.999Z"
+  },
+  "p_470_41aa31dd": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Eagle_E175LR_N108HQ_@IND.jpg",
+    "aircraftId": "embraer-e175",
+    "reviewedAt": "2026-12-18T20:48:08.622Z"
+  },
+  "p_471_03f49187": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Another_E190_lands_in_Ottawa_(26986397843).jpg",
+    "aircraftId": "embraer-e190",
+    "reviewedAt": "2026-12-18T20:48:10.454Z"
+  },
+  "p_473_7d83af5a": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Canada_Embraer_190_at_SFO_(7242289296).jpg",
+    "aircraftId": "embraer-e190",
+    "reviewedAt": "2026-12-18T20:48:15.379Z"
+  },
+  "p_476_8fc8baed": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taken_from_the_Santos_Dumont_Airport_by_Sturm_(Aug_2022)_015.jpg",
+    "aircraftId": "embraer-e195",
+    "reviewedAt": "2026-12-18T20:48:24.487Z"
+  },
+  "p_477_e1e5777d": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flybe_(G-FBEJ),_Belfast_City_Airport,_February_2010_(01).JPG",
+    "aircraftId": "embraer-e195",
+    "reviewedAt": "2026-12-18T20:48:25.862Z"
+  },
+  "p_478_4e809007": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embraer_ERJ-195LR_Air_Europa_(AEA)_%22Ibiza.com%22_EC-LLR_-_MSN_452_(9563580107).jpg",
+    "aircraftId": "embraer-e195",
+    "reviewedAt": "2026-12-18T20:48:26.459Z"
+  },
+  "p_479_35d2a6de": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embraer_ERJ-190-300STD_E190-E2_(cn_20026,_HB-AZB)_2024-07-14_Andre_Gerwing_Collection_ID_020779.jpg",
+    "aircraftId": "embraer-e190-e2",
+    "reviewedAt": "2026-12-18T20:48:27.053Z"
+  },
+  "p_480_8a2bfd22": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embraer_190-E2_Helvetic_Airways_podchodzi_do_l%C4%85dowania_na_lotnisku_Pozna%C5%84_%C5%81awica_Airport_-_maj_2026.jpg",
+    "aircraftId": "embraer-e190-e2",
+    "reviewedAt": "2026-12-18T20:48:27.687Z"
+  },
+  "p_481_5b08d783": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HB-AZB.jpg",
+    "aircraftId": "embraer-e190-e2",
+    "reviewedAt": "2026-12-18T20:48:28.720Z"
+  },
+  "p_482_e2e59aa2": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embraer_ERJ-145_at_BIL_(1).jpg",
+    "aircraftId": "embraer-erj-145",
+    "reviewedAt": "2026-12-18T20:48:29.407Z"
+  },
+  "p_485_245a8455": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_N722EV-_Bombardier_CRJ700_(33992093034).jpg",
+    "aircraftId": "bombardier-crj-700",
+    "reviewedAt": "2026-12-18T20:48:35.074Z"
+  },
+  "p_489_5d79a527": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombardier_CRJ1000_(36706723013).jpg",
+    "aircraftId": "bombardier-crj-1000",
+    "reviewedAt": "2026-12-18T20:48:39.833Z"
+  },
+  "p_490_88021833": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ATR_42-600_ATR_%22House_colors%22_F-WWLY_-_MSN_811_(9739866341).jpg",
+    "aircraftId": "atr-42",
+    "reviewedAt": "2026-12-18T20:48:40.584Z"
+  },
+  "p_491_f2c790ce": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:In-flight_calibration.jpg",
+    "aircraftId": "atr-42",
+    "reviewedAt": "2026-12-18T20:48:43.983Z"
+  },
+  "p_492_c9a69635": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PAL_Airlines_-_Dash_8_Q400_2.jpg",
+    "aircraftId": "dhc-dash-8-q400",
+    "reviewedAt": "2026-12-18T20:48:45.329Z"
+  },
+  "p_493_19ecf2f6": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_(Dash8-400)_16.jpg",
+    "aircraftId": "dhc-dash-8-q400",
+    "reviewedAt": "2026-12-18T20:48:46.514Z"
+  },
+  "p_497_4942bed4": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linkskurve_(42644788).jpeg",
+    "aircraftId": "mcdonnell-douglas-md-11",
+    "reviewedAt": "2026-12-18T20:48:57.415Z"
+  },
+  "p_498_e9f5a602": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FINNAIR,_Oy_McDonnell_Douglas_MD-11_(OH-LGC_48512_529)_(5046462345).jpg",
+    "aircraftId": "mcdonnell-douglas-md-11",
+    "reviewedAt": "2026-12-18T20:48:58.927Z"
+  },
+  "p_499_a04756a9": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Finnair_McDonnell_Douglas_MD-11_OH-LGD_Helsinki_2006_(02).jpg",
+    "aircraftId": "mcdonnell-douglas-md-11",
+    "reviewedAt": "2026-12-18T20:49:00.136Z"
+  },
+  "p_502_450e0f72": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_MD-82_YV2927_nueva_imagen.jpg",
+    "aircraftId": "mcdonnell-douglas-md-80",
+    "reviewedAt": "2026-12-18T20:49:03.145Z"
+  },
+  "p_503_b0ad744f": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeronaves_TSM_MD-83SF_XA-TSM_@IND.jpg",
+    "aircraftId": "mcdonnell-douglas-md-80",
+    "reviewedAt": "2026-12-18T20:49:04.754Z"
+  },
+  "p_504_c4710ba2": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DC3bensonairport.jpg",
+    "aircraftId": "douglas-dc-3",
+    "reviewedAt": "2026-12-18T20:49:06.337Z"
+  },
+  "p_505_3cf1d7fa": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rich_International_Airways_Lockheed_L-1011-385-1_TriStar_50_N764BE.jpg",
+    "aircraftId": "lockheed-l-1011",
+    "reviewedAt": "2026-12-18T20:49:09.980Z"
+  },
+  "p_506_b97a1347": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Concorde_102_G-BOAF_British_Airways,_Manchester,_July_1982._(5520336041).jpg",
+    "aircraftId": "concorde",
+    "reviewedAt": "2026-12-18T20:49:11.582Z"
+  },
+  "p_507_f0b6088e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:02.03.69_1er_vol_de_Concorde_avec_Jacqueline_Auriol_(1969)_-_53Fi1871.jpg",
+    "aircraftId": "concorde",
+    "reviewedAt": "2026-12-18T20:49:17.737Z"
+  },
+  "p_508_5f4389ad": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-919X@PEK_(20240829112235).jpg",
+    "aircraftId": "comac-c919",
+    "reviewedAt": "2026-12-18T20:49:18.457Z"
+  },
+  "p_509_f0d96260": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:China_Southern_Airlines_Comac_C919_B-658P_on_final_approach_to_Shanghai_Hongqiao_June_2025.jpg",
+    "aircraftId": "comac-c919",
+    "reviewedAt": "2026-12-18T20:49:19.249Z"
+  },
+  "p_510_f367de35": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-658M_-_COMAC_Express_-_COMAC_C919_-_00017_-_VGHS.jpg",
+    "aircraftId": "comac-c919",
+    "reviewedAt": "2026-12-18T20:49:20.136Z"
+  },
+  "p_511_a4b4e370": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:China_Southern_Airline_C919_at_CAN.jpg",
+    "aircraftId": "comac-c919",
+    "reviewedAt": "2026-12-18T20:49:21.033Z"
+  },
+  "p_512_ae75a372": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_Business_Jet_(6749182907).jpg",
+    "aircraftId": "sukhoi-ssj-100",
+    "reviewedAt": "2026-12-18T20:49:21.900Z"
+  },
+  "p_513_a7ca2a5d": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SuperJet_in_Pulkovo_Airport.jpg",
+    "aircraftId": "sukhoi-ssj-100",
+    "reviewedAt": "2026-12-18T20:49:23.719Z"
+  },
+  "p_516_c01578ba": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:VH-ZRM_at_Wellcamp_Airport_19-11-2023.jpg",
+    "aircraftId": "saab-340",
+    "reviewedAt": "2026-12-18T20:49:28.385Z"
+  },
+  "p_517_2e6e7223": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg",
+    "aircraftId": "f-16-fighting-falcon",
+    "reviewedAt": "2026-12-18T20:49:29.847Z"
+  },
+  "p_519_2d14fd40": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-15_Eagle_missile_armament_at_White_Sands_1980.JPEG",
+    "aircraftId": "f-15-eagle",
+    "reviewedAt": "2026-12-18T20:49:35.979Z"
+  },
+  "p_520_a6ea8fb3": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-15_Eagle_landing_with_the_speed_brake_up.jpg",
+    "aircraftId": "f-15-eagle",
+    "reviewedAt": "2026-12-18T20:49:37.087Z"
+  },
+  "p_521_cfe06531": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-22_inaugural_deployment_to_Europe_150828-F-VS255-101.jpg",
+    "aircraftId": "f-22-raptor",
+    "reviewedAt": "2026-12-18T20:49:39.800Z"
+  },
+  "p_522_2477102b": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-22_landing_on_Iwo_Jima.jpg",
+    "aircraftId": "f-22-raptor",
+    "reviewedAt": "2026-12-18T20:49:41.309Z"
+  },
+  "p_523_e9afdbf6": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-22_Eielson_testing.jpg",
+    "aircraftId": "f-22-raptor",
+    "reviewedAt": "2026-12-18T20:49:42.391Z"
+  },
+  "p_524_c2c5a9bd": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-35_Lightning_II_aircraft_fly_nighttime_mission_over_CENTCOM_AOR_(9407115).jpg",
+    "aircraftId": "f-35-lightning-ii",
+    "reviewedAt": "2026-12-18T20:49:44.900Z"
+  },
+  "p_526_1440bbb4": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-14A_of_VF-302_in_flight_with_416_Sqn_CF-18_Hornet_1990.JPEG",
+    "aircraftId": "fa-18-hornet",
+    "reviewedAt": "2026-12-18T20:49:53.208Z"
+  },
+  "p_527_1cbc1e46": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kentcuky_Airmen_provide_tactical_airlift_for_RAFL26_formation_flight_(9765431).jpg",
+    "aircraftId": "dassault-rafale",
+    "reviewedAt": "2026-12-18T20:49:53.870Z"
+  },
+  "p_528_fd841f70": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airpower_on_Display_at_Paris_Airshow_2025_(9124212).jpg",
+    "aircraftId": "dassault-rafale",
+    "reviewedAt": "2026-12-18T20:49:54.517Z"
+  },
+  "p_530_21d92b0d": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_3083_(8489115997).jpg",
+    "aircraftId": "eurofighter-typhoon",
+    "reviewedAt": "2026-12-18T20:49:57.836Z"
+  },
+  "p_531_ad5d230d": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2_x_Saab_JAS-39_Gripen_and_2_x_Aero_L-159_of_the_Czech_Air_Force,_based_at_AFB_%C4%8C%C3%A1slav,_inflight.jpg",
+    "aircraftId": "saab-jas-39-gripen",
+    "reviewedAt": "2026-12-18T20:49:58.753Z"
+  },
+  "p_532_ff825758": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab_JAS-39_Gripen_of_the_Czech_Air_Force_taking_off_from_AFB_%C4%8C%C3%A1slav.jpg",
+    "aircraftId": "saab-jas-39-gripen",
+    "reviewedAt": "2026-12-18T20:49:59.486Z"
+  },
+  "p_533_1d8b3609": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:130822-F-FT438-420_(9622231019).jpg",
+    "aircraftId": "a-10-thunderbolt-ii",
+    "reviewedAt": "2026-12-18T20:50:01.381Z"
+  },
+  "p_534_b755d29a": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:220422-F-FV908-058_(52024103828).jpg",
+    "aircraftId": "c-17-globemaster-iii",
+    "reviewedAt": "2026-12-18T20:50:02.706Z"
+  },
+  "p_535_df6eb106": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:92-3294_a_C-17A_of_97_AMW_in_the_circuit_at_Altus_AFB_(3304867830).jpg",
+    "aircraftId": "c-17-globemaster-iii",
+    "reviewedAt": "2026-12-18T20:50:03.295Z"
+  },
+  "p_536_18dfcb68": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_U.S._Air_Force_C-17_Globemaster_III_aircraft_flies_over_Joint_Base_Charleston,_S.C.,_May_8,_2013_140508-F-LR006-100.jpg",
+    "aircraftId": "c-17-globemaster-iii",
+    "reviewedAt": "2026-12-18T20:50:04.216Z"
+  },
+  "p_537_2eab35c7": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:139th_supports_Air_Defender_2023_(7888583).jpg",
+    "aircraftId": "c-130-hercules",
+    "reviewedAt": "2026-12-18T20:50:04.958Z"
+  },
+  "p_538_e8f8d31c": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:165th_Airlift_Wing_flies_training_mission_over_Germany_with_Arkansas_Air_National_Guard_during_Air_Defender_2023_(7877459).jpg",
+    "aircraftId": "c-130-hercules",
+    "reviewedAt": "2026-12-18T20:50:05.553Z"
+  },
+  "p_539_abdfa514": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A400M_EC-404_(2).JPG",
+    "aircraftId": "airbus-a400m",
+    "reviewedAt": "2026-12-18T20:50:06.083Z"
+  },
+  "p_540_8a2336a9": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A400M-1953.jpg",
+    "aircraftId": "airbus-a400m",
+    "reviewedAt": "2026-12-18T20:50:06.816Z"
+  },
+  "p_541_2972f706": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_view_of_an_SR-71_Blackbird_aircraft_approaching_a_KC-10_Extender_aircraft_for_in-flight_refueling_during_testing._The_aircraft,_from_the_9th_Strategic_Reconnaissance_Wing,_is_-_DPLA_-_4acca153cb558b42ca2e0f01a6180668.jpeg",
+    "aircraftId": "lockheed-sr-71",
+    "reviewedAt": "2026-12-18T20:50:08.870Z"
+  },
+  "p_542_52c8873e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M-JCBB_Gulfstream_G650_JCB_Ltd_(17248365100).jpg",
+    "aircraftId": "gulfstream-g650",
+    "reviewedAt": "2026-12-18T20:50:10.345Z"
+  },
+  "p_543_a78b166f": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gulfstream_6_VP-CJR_at_PMR_(30444137684).jpg",
+    "aircraftId": "gulfstream-g650",
+    "reviewedAt": "2026-12-18T20:50:11.109Z"
+  },
+  "p_544_f30cef29": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EGLF_-_Gulfstream_G650_-_VP-BCT_(28667476567).jpg",
+    "aircraftId": "gulfstream-g650",
+    "reviewedAt": "2026-12-18T20:50:11.820Z"
+  },
+  "p_545_5247e5a4": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombardier_BD-700-2A12_Global_7500_(c-n_70208,_T-787)_2025-03-24_Andre_Gerwing_Collection_ID_023167.jpg",
+    "aircraftId": "bombardier-global-7500",
+    "reviewedAt": "2026-12-18T20:50:13.153Z"
+  },
+  "p_546_91849285": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:5N-FGY_Bombardier_Global_7500_(BD-700-2A12)_Nigerian_Air_Force_Farnborough_15.7.26.jpg",
+    "aircraftId": "bombardier-global-7500",
+    "reviewedAt": "2026-12-18T20:50:13.812Z"
+  },
+  "p_547_3b9be9d6": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombardier_BD-700-2A12_Global_7500_(C-GOVY,_cn_70117)_(10-20-2022).jpg",
+    "aircraftId": "bombardier-global-7500",
+    "reviewedAt": "2026-12-18T20:50:14.694Z"
+  },
+  "p_548_717f0144": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombardier_BD-700-2A12_Global_7500_(cn_70111,_T7-JUE)_2024-07-13_Andre_Gerwing_Collection_ID_020655.jpg",
+    "aircraftId": "bombardier-global-7500",
+    "reviewedAt": "2026-12-18T20:50:15.336Z"
+  },
+  "p_549_a45c3c02": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:N442WP_Cessna_Citation_X_(7534705040).jpg",
+    "aircraftId": "cessna-citation-x",
+    "reviewedAt": "2026-12-18T20:50:15.811Z"
+  },
+  "p_550_95620d04": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_X_N232CF_BWI_MD1.jpg",
+    "aircraftId": "cessna-citation-x",
+    "reviewedAt": "2026-12-18T20:50:16.333Z"
+  },
+  "p_551_4917448d": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cessna_750_Citation_X_(N200AP,_cn_750-0003)_(4-20-2023).jpg",
+    "aircraftId": "cessna-citation-x",
+    "reviewedAt": "2026-12-18T20:50:19.515Z"
+  },
+  "p_552_f756f6fe": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M-YJET_FA7X_Jet_Aviation_VKO_(33292275674).jpg",
+    "aircraftId": "dassault-falcon-7x",
+    "reviewedAt": "2026-12-18T20:50:24.797Z"
+  },
+  "p_554_69b71225": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HS-IFA_(43729955284).jpg",
+    "aircraftId": "cessna-172",
+    "reviewedAt": "2026-12-18T20:50:25.994Z"
+  },
+  "p_557_078b6f7d": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AN-124_(4136422576)_(2).jpg",
+    "aircraftId": "antonov-an-124",
+    "reviewedAt": "2026-12-18T20:50:36.870Z"
+  },
+  "p_558_0f704683": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FEMA_-_42201_-_Antonov_Cargo_Plane_Arrives_in_American_Samoa_Carrying_Generator.jpg",
+    "aircraftId": "antonov-an-225",
+    "reviewedAt": "2026-12-18T20:50:41.140Z"
+  },
+  "p_559_0973ca77": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:An-225_YYZ_DSC_0455_(15645013827).jpg",
+    "aircraftId": "antonov-an-225",
+    "reviewedAt": "2026-12-18T20:50:44.246Z"
+  },
+  "p_560_0d77b9b7": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_Beluga,_ILA_2024,_Schoenefeld_(ILA43968).jpg",
+    "aircraftId": "airbus-beluga",
+    "reviewedAt": "2026-12-18T20:50:50.720Z"
+  },
+  "p_562_ce726972": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aegean_SX-NET_A320neo.jpg",
+    "aircraftId": "airbus-a320neo",
+    "reviewedAt": "2026-12-18T20:50:54.133Z"
+  },
+  "p_564_179bdf36": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B737_AMX_PVR.jpg",
+    "aircraftId": "boeing-737-700",
+    "reviewedAt": "2026-12-18T20:50:56.717Z"
+  },
+  "p_565_543fa5b3": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N947WN_BWI_MD1.jpg",
+    "aircraftId": "boeing-737-700",
+    "reviewedAt": "2026-12-18T20:50:57.383Z"
+  },
+  "p_566_ca3885ed": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_767-400ER_N845MH_MAC_EGLL_29.05.11.jpg",
+    "aircraftId": "boeing-767-400er",
+    "reviewedAt": "2026-12-18T20:50:57.853Z"
+  },
+  "p_568_711abf71": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Europe_Fokker_100_at_FBU_(22039396774).jpg",
+    "aircraftId": "fokker-100",
+    "reviewedAt": "2026-12-18T20:51:00.103Z"
+  },
+  "p_571_90856776": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Aerospace_Avro_RJ100_(14521581727).jpg",
+    "aircraftId": "bae-146",
+    "reviewedAt": "2026-12-18T20:51:05.786Z"
+  },
+  "p_574_2797ef76": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sky_Gates_-_IL-96-400T_-_RA-96101_-_54803936096.jpg",
+    "aircraftId": "ilyushin-il-96",
+    "reviewedAt": "2026-12-18T20:51:09.472Z"
+  },
+  "p_575_540208da": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilyushin_IL-96-300.jpg",
+    "aircraftId": "ilyushin-il-96",
+    "reviewedAt": "2026-12-18T20:51:10.295Z"
+  },
+  "p_577_fdd0c171": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A%C3%A9roport_Montr%C3%A9al-Trudeau_(YUL)_(2672706057).jpg",
+    "aircraftId": "mcdonnell-douglas-dc-10",
+    "reviewedAt": "2026-12-18T20:51:12.743Z"
+  },
+  "p_578_131a5828": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RA-01508_Saratov_Tsentralny_Airport_01.jpg",
+    "aircraftId": "pilatus-pc-12",
+    "reviewedAt": "2026-12-18T20:51:23.396Z"
+  },
+  "p_579_b9bc0904": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-FVPC_Pilatus_PC12_of_North_Star_Air_at_Cambridge_Bay_Airport.jpg",
+    "aircraftId": "pilatus-pc-12",
+    "reviewedAt": "2026-12-18T20:51:25.213Z"
+  },
+  "p_581_50797777": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balice_-_samolot_na_pasie_03.JPG",
+    "aircraftId": "beechcraft-king-air-350",
+    "reviewedAt": "2026-12-18T20:51:29.987Z"
+  },
+  "p_584_ea57cd65": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Air_(52314725873).jpg",
+    "aircraftId": "beechcraft-king-air-350",
+    "reviewedAt": "2026-12-18T20:51:34.146Z"
+  },
+  "p_585_303fc81e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:French_Air_Force_Mirage_2000.JPEG",
+    "aircraftId": "dassault-mirage-2000",
+    "reviewedAt": "2026-12-18T20:51:34.987Z"
+  },
+  "p_586_503b1891": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000-5_participating_in_Odyssey_Dawn.jpg",
+    "aircraftId": "dassault-mirage-2000",
+    "reviewedAt": "2026-12-18T20:51:35.447Z"
+  },
+  "p_587_b5af69fe": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Fighter_Squadron_41_(VF-41)_F-14A_Tomcat_aircraft_comes_in_for_an_arrested_landing_aboard_the_nuclear-powered_aircraft_carrier_USS_THEODORE_ROOSEVELT_(CVN-71)._The_ROOSEVELT_is_on_-_DPLA_-_228ea3aac00b2fecb023c49701d5fbb5.jpeg",
+    "aircraftId": "grumman-f-14-tomcat",
+    "reviewedAt": "2026-12-18T20:51:41.113Z"
+  },
+  "p_588_9aa90052": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-14_bottom_view_with_wings_forward.jpg",
+    "aircraftId": "grumman-f-14-tomcat",
+    "reviewedAt": "2026-12-18T20:51:42.453Z"
+  },
+  "p_589_92c8fb61": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-14_Tomcat_VF-111.jpg",
+    "aircraftId": "grumman-f-14-tomcat",
+    "reviewedAt": "2026-12-18T20:51:43.545Z"
+  },
+  "p_590_17fb3b31": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DN-SC-85-06856.JPEG",
+    "aircraftId": "grumman-f-14-tomcat",
+    "reviewedAt": "2026-12-18T20:51:44.391Z"
+  },
+  "p_591_d32cbf5f": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-2_Spirit_combat_mission_(9436272).jpg",
+    "aircraftId": "northrop-b-2-spirit",
+    "reviewedAt": "2026-12-18T20:51:45.897Z"
+  },
+  "p_593_c38e4c7a": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:96th_Bomb_Squadron_B-52_flies_over_Dubai_Airshow_2025.jpg",
+    "aircraftId": "boeing-b-52-stratofortress",
+    "reviewedAt": "2026-12-18T20:51:48.726Z"
+  },
+  "p_598_53d17008": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMX-1_Bell_Boeing_MV-22B_Osprey_168284.jpg",
+    "aircraftId": "bell-boeing-v-22-osprey",
+    "reviewedAt": "2026-12-18T20:52:04.474Z"
+  },
+  "p_602_26bf0b74": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:220421-F-FD742-1272_(52020988119).jpg",
+    "aircraftId": "p-51-mustang",
+    "reviewedAt": "2026-12-18T20:52:19.304Z"
+  },
+  "p_603_ea737b05": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:P-51_Mustang_with_shark_beak_in_Jogja_colorized_by_colorbykevin.jpg",
+    "aircraftId": "p-51-mustang",
+    "reviewedAt": "2026-12-18T20:52:21.439Z"
+  },
+  "p_604_65b6723e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A330-743L_Beluga_XL_F-WBXL_5D4_8627_(52256764384).jpg",
+    "aircraftId": "airbus-beluga-xl",
+    "reviewedAt": "2026-12-18T20:52:22.512Z"
+  },
+  "p_605_9749f609": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-WBXL_-_Airbus_A330-743L_Beluga_XL_(48928991596).jpg",
+    "aircraftId": "airbus-beluga-xl",
+    "reviewedAt": "2026-12-18T20:52:23.040Z"
+  },
+  "p_606_be96da88": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_Transport_International_F-GXLH_Airbus_A330-743L_%27Beluga_XL%27_Toulouse-Blagnac_Airport_(TLS_LFBO)_(52723484822).jpg",
+    "aircraftId": "airbus-beluga-xl",
+    "reviewedAt": "2026-12-18T20:52:23.590Z"
+  },
+  "p_607_9d92e7d0": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg-Finkenwerder_Airport_Airbus_Transport_International_Airbus_A330-743L_Beluga_XL_F-GXLG_(DSC09709).jpg",
+    "aircraftId": "airbus-beluga-xl",
+    "reviewedAt": "2026-12-18T20:52:24.205Z"
+  },
+  "p_608_aea675fb": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A330-743L_-_Beluga_XL_(c-n_1824,_F-GXLG)_2026-03-30_Andre_Gerwing_Collection_ID_028124.jpg",
+    "aircraftId": "airbus-beluga-xl",
+    "reviewedAt": "2026-12-18T20:52:24.727Z"
+  },
+  "p_609_32f252ff": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_Beluga_XL_%C3%BCber_Hamburg.jpg",
+    "aircraftId": "airbus-beluga-xl",
+    "reviewedAt": "2026-12-18T20:52:29.989Z"
+  },
+  "p_610_4a869ae4": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:747_LCF_takeoff_from_KPAE_(7925914656).jpg",
+    "aircraftId": "boeing-747-dreamlifter",
+    "reviewedAt": "2026-12-18T20:52:33.369Z"
+  },
+  "p_611_7ee57e55": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_dreamlifters_at_Boeing_Everett_factory.JPG",
+    "aircraftId": "boeing-747-dreamlifter",
+    "reviewedAt": "2026-12-18T20:52:38.420Z"
+  },
+  "p_612_0a66dab0": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_North_Charleston2.jpg",
+    "aircraftId": "boeing-747-dreamlifter",
+    "reviewedAt": "2026-12-18T20:52:44.951Z"
+  },
+  "p_613_b4cc530e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B747_LCF.JPG",
+    "aircraftId": "boeing-747-dreamlifter",
+    "reviewedAt": "2026-12-18T20:52:46.334Z"
+  },
+  "p_614_224301a9": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:N718BA_B747-4H6LCF(Dreamlifter)_Boeing(Atlas_Air)_PAE_31JUL13_(9414020652).jpg",
+    "aircraftId": "boeing-747-dreamlifter",
+    "reviewedAt": "2026-12-18T20:52:47.247Z"
+  },
+  "p_615_6e36a661": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747_LCF_Dreamlifter.jpg",
+    "aircraftId": "boeing-747-dreamlifter",
+    "reviewedAt": "2026-12-18T20:52:49.253Z"
+  },
+  "p_616_ef09dece": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iljuschin_Il-76_Airport_Rundu.jpg",
+    "aircraftId": "ilyushin-il-76",
+    "reviewedAt": "2026-12-18T20:52:51.843Z"
+  },
+  "p_619_c1a9184e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ecopatrol_IL-76MD_UR-76438_(6822777755).jpg",
+    "aircraftId": "ilyushin-il-76",
+    "reviewedAt": "2026-12-18T20:53:00.280Z"
+  },
+  "p_621_a77202f4": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IL76_%26_SU27_-_RIAT_2017_(36355386133).jpg",
+    "aircraftId": "ilyushin-il-76",
+    "reviewedAt": "2026-12-18T20:53:04.856Z"
+  },
+  "p_623_8c2e9c94": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Daiichi_Airlines_DHC-6_Twin_Otter_parked_at_Hateruma_Airport.jpg",
+    "aircraftId": "dhc-6-twin-otter",
+    "reviewedAt": "2026-12-18T20:53:07.276Z"
+  },
+  "p_624_c204bb1e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Seychelles_Twin_Otter_at_Bird_Island_Airport_(3).jpg",
+    "aircraftId": "dhc-6-twin-otter",
+    "reviewedAt": "2026-12-18T20:53:09.352Z"
+  },
+  "p_625_5af3f12f": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avi%C3%B3n-del-SENAN-De-Havilland-Canada-DHC-6-Twin_Otter190715.jpg",
+    "aircraftId": "dhc-6-twin-otter",
+    "reviewedAt": "2026-12-18T20:53:10.093Z"
+  },
+  "p_626_fbcff5e4": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Adelphi_Twin_Otter_landing.jpg",
+    "aircraftId": "dhc-6-twin-otter",
+    "reviewedAt": "2026-12-18T20:53:10.980Z"
+  },
+  "p_627_4689d7ae": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fokker_F-50_of_the_Royal_Thai_Police_at_Khon_Kaen-KKC,Thailand.jpg",
+    "aircraftId": "fokker-50",
+    "reviewedAt": "2026-12-18T20:53:11.505Z"
+  },
+  "p_629_4a09ca7d": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fokker_50_PH-JXJ_IMG_7126_(9458936377).jpg",
+    "aircraftId": "fokker-50",
+    "reviewedAt": "2026-12-18T20:53:15.930Z"
+  },
+  "p_630_a3fcbc71": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antwerp_Fokker_F50_Air_Antwerp_OO-VLS_15.jpg",
+    "aircraftId": "fokker-50",
+    "reviewedAt": "2026-12-18T20:53:18.882Z"
+  },
+  "p_631_8e79ca44": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fajr_Airlines_Fokker_50_5Y-GMI_Nairobi_2025_(01).jpg",
+    "aircraftId": "fokker-50",
+    "reviewedAt": "2026-12-18T20:53:19.798Z"
+  },
+  "p_633_d88302b4": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabena_Sud_SE-210_Caravelle_VI-N_OO-SRI.jpg",
+    "aircraftId": "sud-aviation-caravelle",
+    "reviewedAt": "2026-12-18T20:53:27.895Z"
+  },
+  "p_634_40a7710c": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caravelle_Avignon.JPG",
+    "aircraftId": "sud-aviation-caravelle",
+    "reviewedAt": "2026-12-18T20:53:29.677Z"
+  },
+  "p_635_8eba06c8": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxair_Caravelle_(6961673126).jpg",
+    "aircraftId": "sud-aviation-caravelle",
+    "reviewedAt": "2026-12-18T20:53:31.306Z"
+  },
+  "p_637_c8e38b0e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HB-ICZ_Swissair_Caravelle.jpg",
+    "aircraftId": "sud-aviation-caravelle",
+    "reviewedAt": "2026-12-18T20:53:33.602Z"
+  },
+  "p_638_b9fef163": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Airlines_N186GC_On_Approach_for_Boulder_City_Airport.jpg",
+    "aircraftId": "cessna-208-caravan",
+    "reviewedAt": "2026-12-18T20:53:34.460Z"
+  },
+  "p_639_4e0bc3bd": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bering_Air_Cessna_208B_Grand_Caravan_(N215BA).jpg",
+    "aircraftId": "cessna-208-caravan",
+    "reviewedAt": "2026-12-18T20:53:36.720Z"
+  },
+  "p_640_4ca4d317": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airplane_over_Vlora,Cesna_208_Grand_Caravan_EX.jpg",
+    "aircraftId": "cessna-208-caravan",
+    "reviewedAt": "2026-12-18T20:53:38.343Z"
+  },
+  "p_642_aaea899b": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xwing%27s_autonomous_aircraft,_N101XW,_a_Cessna_208B_Grand_Caravan,_receives_fuel_before_taking_off_at_McClellan_Airfield_in_Sacramento,_California,_January_27,_2024.jpg",
+    "aircraftId": "cessna-208-caravan",
+    "reviewedAt": "2026-12-18T20:53:41.126Z"
+  },
+  "p_644_147645d1": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-5_Galaxy.jpg",
+    "aircraftId": "lockheed-c-5-galaxy",
+    "reviewedAt": "2026-12-18T20:53:49.927Z"
+  },
+  "p_646_24601b4a": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_air-to-air_front_view_of_a_C-5A_Galaxy_aircraft,_in_a_camouflage_paint_scheme,_as_it_flys_over_the_San_Francisco_Bay_DF-ST-83-10600.jpg",
+    "aircraftId": "lockheed-c-5-galaxy",
+    "reviewedAt": "2026-12-18T20:53:54.927Z"
+  },
+  "p_647_e047edda": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:22d_Military_Airlift_Squadron_C-5A_Galaxy_European_camouflage_pattern.jpg",
+    "aircraftId": "lockheed-c-5-galaxy",
+    "reviewedAt": "2026-12-18T20:53:55.927Z"
+  },
+  "p_648_2606dbf7": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:433rd_Airlift_Wing_C-5_Galaxy_flies_over_the_runway_at_Eglin_Air_Force_Base.jpg",
+    "aircraftId": "lockheed-c-5-galaxy",
+    "reviewedAt": "2026-12-18T20:53:57.185Z"
+  },
+  "p_649_232306b7": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:120124-F-KX404-254_(6851720195).jpg",
+    "aircraftId": "rockwell-b-1-lancer",
+    "reviewedAt": "2026-12-18T20:53:58.652Z"
+  },
+  "p_651_1140bc57": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_B-1_Lancer_performs_a_fly-by_during_a_firepower_demonstration.jpg",
+    "aircraftId": "rockwell-b-1-lancer",
+    "reviewedAt": "2026-12-18T20:54:00.882Z"
+  },
+  "p_652_3617b645": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-1B_Breaking_the_sound_barrier.jpg",
+    "aircraftId": "rockwell-b-1-lancer",
+    "reviewedAt": "2026-12-18T20:54:03.496Z"
+  },
+  "p_653_3d0f9f7e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20050207-F-LSC-228_(34646808736).jpg",
+    "aircraftId": "rockwell-b-1-lancer",
+    "reviewedAt": "2026-12-18T20:54:05.001Z"
+  },
+  "p_654_a5a55223": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_at_EAA_AirVenture_Oshkosh_(NHQ20260724_admin_0025).jpg",
+    "aircraftId": "mikoyan-mig-29",
+    "reviewedAt": "2026-12-18T20:54:06.227Z"
+  },
+  "p_657_727410f8": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slovak_MiG-29_in_flight_over_countryside.jpg",
+    "aircraftId": "mikoyan-mig-29",
+    "reviewedAt": "2026-12-18T20:54:09.127Z"
+  },
+  "p_658_812ff83e": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:264,_Bangladesh_Air_Force_MiG-29_blue_scheme_aircraft_in_flight,_2018.jpg",
+    "aircraftId": "mikoyan-mig-29",
+    "reviewedAt": "2026-12-18T20:54:09.835Z"
+  },
+  "p_659_77f83d53": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Su-27SM3_in_flight,_Celebration_of_the_100th_anniversary_of_Russian_Air_Force.jpg",
+    "aircraftId": "sukhoi-su-27",
+    "reviewedAt": "2026-12-18T20:54:10.393Z"
+  },
+  "p_661_f5a4a39c": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sukhoi_su-27_(blue)_flying_in_sky.jpg",
+    "aircraftId": "sukhoi-su-27",
+    "reviewedAt": "2026-12-18T20:54:12.186Z"
+  },
+  "p_662_a0708149": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RIAT_2018_-_Take_off,_landing_and_taxi_IMGP3375_(43521217682).jpg",
+    "aircraftId": "sukhoi-su-27",
+    "reviewedAt": "2026-12-18T20:54:12.887Z"
+  },
+  "p_664_799097d8": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:8th_Tactical_Fighter_Wing_F-4E_taxiing_out_for_take-off_at_Ubon.jpg",
+    "aircraftId": "mcdonnell-douglas-f-4-phantom",
+    "reviewedAt": "2026-12-18T20:54:14.489Z"
+  },
+  "p_666_bc474bee": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:57th_Fighter_Interceptor_Squadron_F-4E_66-300.jpg",
+    "aircraftId": "mcdonnell-douglas-f-4-phantom",
+    "reviewedAt": "2026-12-18T20:54:16.651Z"
+  },
+  "p_667_a3b8cf23": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F4_at_Woodring_Airport_in_Enid,_OK_-_panoramio.jpg",
+    "aircraftId": "mcdonnell-douglas-f-4-phantom",
+    "reviewedAt": "2026-12-18T20:54:19.525Z"
+  },
+  "p_670_7410a96d": {
+    "status": "correct",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B-17_Flying_Fortress_-_Flickr_-_Triple-green.jpg",
+    "aircraftId": "boeing-b-17-flying-fortress",
+    "reviewedAt": "2026-12-18T20:54:24.069Z"
   }
 }

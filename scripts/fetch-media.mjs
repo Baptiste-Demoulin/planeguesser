@@ -225,6 +225,22 @@ async function listCategoryFiles(categoryTitle, limit = 55) {
   return (data.query?.categorymembers || []).map((m) => m.title);
 }
 
+const SUBCAT_EXCLUDE_RE =
+  /\b(interior|cockpit|cabin|model|models|crash|accident|incident|video|videos|diagram|drawing|engine|engines|wing|wings|tail|seat|seats|detail|details|part|parts|scrap|wreck|damaged|broken|boneyard|museum|mockup|sim|construction|assembly|gear|wheel|nose|door|galley|lavatory|cargo\s*hold|by\s*location|by\s*year|by\s*airport|by\s*registration|by\s*country)\b/i;
+
+async function listCategorySubcats(categoryTitle, limit = 25) {
+  const data = await commonsApi({
+    action: "query",
+    list: "categorymembers",
+    cmtitle: categoryTitle,
+    cmtype: "subcat",
+    cmlimit: String(limit),
+  });
+  return (data.query?.categorymembers || [])
+    .map((m) => m.title)
+    .filter((t) => !SUBCAT_EXCLUDE_RE.test(t));
+}
+
 async function searchCommonsFiles(query, limit = 35) {
   const data = await commonsApi({
     action: "query",
@@ -296,11 +312,15 @@ function scorePhotoCandidate(title, info, aircraft, { fromCategory = false, reje
   if (PHOTO_EXCLUDE_RE.test(combinedText)) return null;
   if (MULTI_PLANE_TITLE_RE.test(title.replace(/_/g, " "))) return null;
 
-  // Prevent A320neo photos leaking into A320ceo and vice versa
+  // Prevent closely related variants from leaking into each other
   const lcTitle = title.toLowerCase();
   if (aircraft.id === "airbus-a320" && /a320neo|a320-2[57]\d/.test(lcTitle)) return null;
   if (aircraft.id === "airbus-a310" && /a300/.test(lcTitle)) return null;
   if (aircraft.id === "airbus-beluga" && /beluga\s*xl|a330-743/.test(lcTitle)) return null;
+  if (aircraft.id === "boeing-747-400" && /dreamlifter|747-409\(lcf\)|large\s*cargo\s*freighter/.test(lcTitle)) return null;
+  if (aircraft.id === "boeing-747-8f" && /dreamlifter|lcf/.test(lcTitle)) return null;
+  if (aircraft.id === "fokker-100" && /fokker\s*50|fokker\s*70/.test(lcTitle)) return null;
+  if (aircraft.id === "fokker-50" && /fokker\s*100|fokker\s*70/.test(lcTitle)) return null;
 
   // Require positive aircraft token relevance
   const relevanceTokens = buildRelevanceTokens(aircraft);
@@ -559,21 +579,51 @@ async function fetchPhotosForModel(aircraft, needed, { usedSourceUrls, rejectedU
 
   for (const cat of aircraft.photoCategories || []) {
     try {
-      const files = await listCategoryFiles(cat, 55);
+      const files = await listCategoryFiles(cat, 90);
       for (const t of files) {
         if (PHOTO_EXT_RE.test(t) && !PHOTO_EXCLUDE_RE.test(t) && !MULTI_PLANE_TITLE_RE.test(t.replace(/_/g, " "))) {
           categoryTitles.add(t);
         }
       }
-      if (categoryTitles.size >= 36) break;
+      if (categoryTitles.size >= 60) break;
     } catch (err) {
       console.warn(`  [CAT ERR] ${cat}: ${err.message}`);
     }
   }
 
-  if (categoryTitles.size < needed * 5 && aircraft.photoQuery) {
+  // If direct category files are sparse (common when Wikimedia organizes airliners by airline subcats),
+  // descend 1 level into safe exterior subcategories (including "by airline" -> airline subcats).
+  if (categoryTitles.size < needed * 8 && (aircraft.photoCategories || []).length > 0) {
     try {
-      const hits = await searchCommonsFiles(aircraft.photoQuery, 35);
+      const rootCat = aircraft.photoCategories[0];
+      let subcats = await listCategorySubcats(rootCat, 25);
+      const byAirline = subcats.find((s) => /by\s+airline/i.test(s));
+      if (byAirline) {
+        const airlineSubcats = await listCategorySubcats(byAirline, 20);
+        subcats = [...airlineSubcats, ...subcats.filter((s) => s !== byAirline)];
+      }
+      for (const sub of subcats.slice(0, 10)) {
+        if (/by\s+airline/i.test(sub)) continue;
+        try {
+          const files = await listCategoryFiles(sub, 30);
+          for (const t of files) {
+            if (PHOTO_EXT_RE.test(t) && !PHOTO_EXCLUDE_RE.test(t) && !MULTI_PLANE_TITLE_RE.test(t.replace(/_/g, " "))) {
+              categoryTitles.add(t);
+            }
+          }
+          if (categoryTitles.size >= 60) break;
+        } catch {
+          // ignore individual subcat errors
+        }
+      }
+    } catch (err) {
+      console.warn(`  [SUBCAT ERR] ${aircraft.id}: ${err.message}`);
+    }
+  }
+
+  if (categoryTitles.size < needed * 10 && aircraft.photoQuery) {
+    try {
+      const hits = await searchCommonsFiles(aircraft.photoQuery, 50);
       for (const t of hits) {
         if (
           !categoryTitles.has(t) &&
@@ -589,7 +639,7 @@ async function fetchPhotosForModel(aircraft, needed, { usedSourceUrls, rejectedU
     }
   }
 
-  const allTitles = [...categoryTitles, ...searchTitles].slice(0, 42);
+  const allTitles = [...categoryTitles, ...searchTitles].slice(0, 85);
   if (allTitles.length === 0) return [];
 
   const infos = await fetchImageInfoBatch(allTitles, 1280);
@@ -604,18 +654,30 @@ async function fetchPhotosForModel(aircraft, needed, { usedSourceUrls, rejectedU
     }
   }
 
-  return selectDiverseCandidates(scored, needed + 3);
+  return selectDiverseCandidates(scored, needed + 5);
 }
 
-async function buildIllustrations(seed, rejectedUrls) {
-  cleanDir(ILLUS_DIR);
-  const illusEntries = seed.filter((a) => a.illustration && a.illustration.title);
+async function buildIllustrations(
+  seed,
+  rejectedUrls,
+  { preserveExisting = false, existingIllustrations = [], startSeq = 0 } = {}
+) {
+  if (!preserveExisting) {
+    cleanDir(ILLUS_DIR);
+  }
+  const existingByAircraft = new Set(existingIllustrations.map((m) => m.aircraftId));
+  const illusEntries = seed.filter(
+    (a) => a.illustration && a.illustration.title && (!preserveExisting || !existingByAircraft.has(a.id))
+  );
+  if (illusEntries.length === 0) {
+    return [...existingIllustrations];
+  }
   const uniqueIllusTitles = [...new Set(illusEntries.map((a) => a.illustration.title))];
   const illusInfos = await fetchImageInfoBatch(uniqueIllusTitles, 1800);
   const illusInfoByTitle = new Map(illusInfos.map((x) => [x.title, x.info]));
   const rawIllusCache = new Map();
-  const assets = [];
-  let illusSeq = 0;
+  const assets = [...existingIllustrations];
+  let illusSeq = preserveExisting ? startSeq : 0;
 
   for (const aircraft of illusEntries) {
     const spec = aircraft.illustration;
@@ -691,15 +753,12 @@ async function main() {
   fs.mkdirSync(ILLUS_DIR, { recursive: true });
   fs.mkdirSync(path.dirname(DATA_OUT_PATH), { recursive: true });
 
-  // Phase 1: Uniform technical illustrations
-  console.log("\n=== PHASE 1: Processing uniform technical illustrations ===");
-  const illustrations = await buildIllustrations(seed, rejectedUrls);
-  console.log(`Phase 1 complete: ${illustrations.length} uniform illustrations generated.`);
-
-  // Phase 2: Photos (either preserve existing verified photos in --expand / --refresh-illustrations, or fresh rebuild)
+  // Load existing verified assets in --expand or --refresh-illustrations mode
   let keptPhotos = [];
+  let keptIllustrations = [];
   const usedSourceUrls = new Set();
   let photoSeq = 0;
+  let illusSeq = 0;
 
   if (expandMode || refreshIllustrationsOnly) {
     if (!fs.existsSync(DATA_OUT_PATH)) {
@@ -707,23 +766,42 @@ async function main() {
     }
     const existing = JSON.parse(fs.readFileSync(DATA_OUT_PATH, "utf8"));
     for (const m of existing.media || []) {
-      if (m.kind !== "photo") continue;
+      const fp = path.join(ROOT, "public", m.src.replace(/^\//, ""));
       if (rejectedUrls.has(m.sourceUrl)) {
-        const fp = path.join(ROOT, "public", m.src.replace(/^\//, ""));
         if (fs.existsSync(fp)) fs.unlinkSync(fp);
         continue;
       }
-      const fp = path.join(ROOT, "public", m.src.replace(/^\//, ""));
       if (!fs.existsSync(fp)) continue;
-      keptPhotos.push(m);
-      usedSourceUrls.add(m.sourceUrl);
-      const match = /^p_(\d+)_/.exec(m.id);
-      if (match) photoSeq = Math.max(photoSeq, Number(match[1]));
+
+      if (m.kind === "photo") {
+        keptPhotos.push(m);
+        usedSourceUrls.add(m.sourceUrl);
+        const match = /^p_(\d+)_/.exec(m.id);
+        if (match) photoSeq = Math.max(photoSeq, Number(match[1]));
+      } else if (m.kind === "illustration" && expandMode && !refreshIllustrationsOnly) {
+        keptIllustrations.push(m);
+        const match = /^i_(\d+)_/.exec(m.id);
+        if (match) illusSeq = Math.max(illusSeq, Number(match[1]));
+      }
     }
-    console.log(`Preserved ${keptPhotos.length} verified existing photos (highest seq: ${photoSeq}).`);
+    console.log(
+      `Preserved ${keptPhotos.length} verified photos (highest seq: ${photoSeq}) and ${keptIllustrations.length} verified illustrations (highest seq: ${illusSeq}).`
+    );
   } else {
     cleanDir(PHOTOS_DIR);
   }
+
+  // Phase 1: Uniform technical illustrations
+  console.log("\n=== PHASE 1: Processing uniform technical illustrations ===");
+  const preserveIllus = expandMode && !refreshIllustrationsOnly;
+  const illustrations = await buildIllustrations(seed, rejectedUrls, {
+    preserveExisting: preserveIllus,
+    existingIllustrations: keptIllustrations,
+    startSeq: illusSeq,
+  });
+  console.log(
+    `Phase 1 complete: ${illustrations.length} uniform illustrations (${illustrations.length - keptIllustrations.length} new).`
+  );
 
   const newPhotos = [];
   if (!refreshIllustrationsOnly) {
@@ -802,11 +880,13 @@ async function main() {
       facts: a.facts,
     }));
 
+  const tmpDataPath = `${DATA_OUT_PATH}.tmp.${process.pid}`;
   fs.writeFileSync(
-    DATA_OUT_PATH,
+    tmpDataPath,
     JSON.stringify({ generatedAt: new Date().toISOString(), aircraft: includedAircraft, media: allMedia }, null, 2) + "\n",
     "utf8"
   );
+  fs.renameSync(tmpDataPath, DATA_OUT_PATH);
 
   const photosCount = keptPhotos.length + newPhotos.length;
   let totalBytes = 0;
@@ -818,10 +898,24 @@ async function main() {
   console.log("\n=== BUILD SUMMARY ===");
   console.log(`Aircraft models: ${includedAircraft.length}`);
   console.log(`Photos:          ${photosCount} (+${newPhotos.length} new)`);
-  console.log(`Illustrations:   ${illustrations.length}`);
+  console.log(`Illustrations:   ${illustrations.length} (+${illustrations.length - keptIllustrations.length} new)`);
   console.log(`Total media:     ${allMedia.length}`);
   console.log(`Total disk size: ${(totalBytes / (1024 * 1024)).toFixed(2)} MB`);
   console.log(`Dataset written: ${DATA_OUT_PATH}`);
+
+  const countsByModel = new Map();
+  for (const m of allMedia) {
+    countsByModel.set(m.aircraftId, (countsByModel.get(m.aircraftId) || 0) + 1);
+  }
+  const underFive = includedAircraft.filter((a) => (countsByModel.get(a.id) || 0) < 5);
+  if (underFive.length > 0) {
+    console.warn(`\nWARN: ${underFive.length} model(s) have < 5 total assets:`);
+    for (const a of underFive) {
+      console.warn(`  - ${a.id}: ${countsByModel.get(a.id) || 0}`);
+    }
+  } else {
+    console.log("All models have >= 5 assets!");
+  }
 }
 
 main().catch((err) => {

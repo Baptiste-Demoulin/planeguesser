@@ -13,12 +13,14 @@
       "wingspanM": 35.1,
       "clue": "Compact twinjet originally developed as the CSeries with large cockpit windows and curved raked wingtips."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
+      "Category:Airbus A220-100 take offs",
+      "Category:Airbus A220-100 taxiing",
       "Category:Airbus A220-100",
       "Category:Bombardier CS100"
     ],
-    "photoQuery": "Airbus A220-100 OR CS100 aircraft"
+    "photoQuery": "Airbus A220-100"
   },
   {
     "id": "airbus-a220-300",
@@ -34,7 +36,7 @@
       "wingspanM": 35.1,
       "clue": "Stretched A220 with two overwing exits per side, pointed nose, and large geared turbofan nacelles."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Airbus A220-300"
     ],
@@ -54,7 +56,7 @@
       "wingspanM": 44.8,
       "clue": "World's first twin-engine widebody with small wingtip fences and a distinctively tall vertical fin."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Airbus A300-600",
       "Category:Airbus A300B4-600R"
@@ -79,7 +81,7 @@
       "wingspanM": 43.9,
       "clue": "Stubby, shortened derivative of the A300 with three doors per side and classic wingtip fences."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Airbus A310-300",
       "Category:Airbus A310"
@@ -104,7 +106,7 @@
       "wingspanM": 34.1,
       "clue": "The 'Baby Bus' — shortest A320 family variant with a single overwing exit and proportionally tall tailfin."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Airbus A318"
     ],
@@ -177,7 +179,7 @@
       "wingspanM": 35.8,
       "clue": "Longest A320 family jet with oversized neo turbofans, upturned sharklets, and four full-size doors or ACF exits."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Airbus A321neo"
     ],
@@ -199,7 +201,11 @@
     },
     "targetPhotos": 5,
     "photoCategories": [
-      "Category:Airbus A330-200"
+      "Category:F-WWCK (aircraft)",
+      "Category:F-WWCB (aircraft)",
+      "Category:Airbus A330-200",
+      "Category:Airbus A330-202",
+      "Category:Airbus A330-243"
     ],
     "photoQuery": "Airbus A330-200",
     "illustration": {
@@ -245,7 +251,7 @@
       "wingspanM": 64,
       "clue": "Re-engined A330 featuring black cockpit 'Zorro' mask, curved sharklets, and large Rolls-Royce Trent 7000 engines."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Airbus A330-900"
     ],
@@ -265,7 +271,7 @@
       "wingspanM": 60.3,
       "clue": "Quadjet sharing the A330-300 fuselage, recognizable by four slender CFM56 engines and a two-wheel center gear."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Airbus A340-300"
     ],
@@ -313,7 +319,7 @@
       "wingspanM": 64.8,
       "clue": "Carbon-composite widebody with signature black cockpit mask, curved scimitar wingtips, and 4-wheel main bogies."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Airbus A350-900"
     ],
@@ -333,7 +339,7 @@
       "wingspanM": 64.8,
       "clue": "Stretched A350 distinguished from the -900 by six-wheel main landing gear bogies and a 7-meter longer fuselage."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Airbus A350-1000"
     ],
@@ -391,7 +397,7 @@
       "wingspanM": 44.4,
       "clue": "Jet-age pioneer with four slim podded engines, swept wings, and a prominent HF antenna probe atop the fin."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Boeing 707-320B",
       "Category:Boeing 707-320C",
@@ -417,7 +423,7 @@
       "wingspanM": 28.4,
       "clue": "Final evolution of the DC-9 line with rear-mounted BR715 turbofans, a T-tail, and a compact fuselage."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Boeing 717-200"
     ],
@@ -441,7 +447,7 @@
       "wingspanM": 32.9,
       "clue": "Unmistakable narrowbody trijet with three rear engines, an S-duct center intake, and a high T-tail."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Boeing 727-200"
     ],
@@ -465,7 +471,7 @@
       "wingspanM": 28.4,
       "clue": "Original 737 variant featuring long, cigar-shaped JT8D low-bypass turbofans tucked directly beneath the wings."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Boeing 737-200"
     ],
@@ -489,8 +495,11 @@
       "wingspanM": 28.9,
       "clue": "737 Classic with flattened 'hamster-pouch' CFM56 inlets, two overwing exits, and no winglets on most frames."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
+      "Category:Boeing 737-400 take offs",
+      "Category:Boeing 737-400 on final approach",
+      "Category:Boeing 737-400 landings",
       "Category:Boeing 737-400"
     ],
     "photoQuery": "Boeing 737-400",
@@ -537,7 +546,7 @@
       "wingspanM": 35.9,
       "clue": "Recognizable by serrated chevrons on the LEAP-1B engine nacelles and split dual-feather AT winglets."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Boeing 737 MAX 8"
     ],
@@ -557,7 +566,7 @@
       "wingspanM": 35.9,
       "clue": "Stretched 737 MAX featuring chevroned engine exhausts, split winglets, and a mid-aft exit door behind the wing."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Boeing 737 MAX 9"
     ],
@@ -577,7 +586,7 @@
       "wingspanM": 59.6,
       "clue": "The original Queen of the Skies with a short upper-deck hump, straight wingtips without winglets, and four engines."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Boeing 747-100"
     ],
@@ -625,7 +634,7 @@
       "wingspanM": 68.4,
       "clue": "Longest passenger 747 with an elongated upper deck, raked wingtips (no winglets), and chevroned GEnx engines."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Boeing 747-8I"
     ],
@@ -645,7 +654,7 @@
       "wingspanM": 68.4,
       "clue": "Dedicated 747-8 freighter combining a short upper-deck hump, windowless main deck, raked wingtips, and chevrons."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Boeing 747-8F"
     ],
@@ -807,6 +816,10 @@
     },
     "targetPhotos": 5,
     "photoCategories": [
+      "Category:Boeing 777-300ER of Air France",
+      "Category:Boeing 777-300ER of Air New Zealand",
+      "Category:Boeing 777-300ER of American Airlines",
+      "Category:Boeing 777-300ER of Cathay Pacific",
       "Category:Boeing 777-300ER"
     ],
     "photoQuery": "Boeing 777-300ER",
@@ -849,11 +862,12 @@
       "wingspanM": 71.8,
       "clue": "World's longest passenger jet with folding composite wingtips, chevroned GE9X engines, and 787-style cockpit windows."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
-      "Category:Boeing 777-9"
+      "Category:Boeing 777-9",
+      "Category:Boeing 777X"
     ],
-    "photoQuery": "intitle:\"Boeing 777-9\" filetype:bitmap"
+    "photoQuery": "\"Boeing 777-9\" OR \"777-9\" OR \"N779XW\" OR \"N779XX\" filetype:bitmap"
   },
   {
     "id": "boeing-787-8",
@@ -893,7 +907,7 @@
       "wingspanM": 60.1,
       "clue": "Mid-length Dreamliner balancing a 63-meter fuselage with chevroned nacelles and gracefully upward-flexing wings."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Boeing 787-9"
     ],
@@ -913,8 +927,12 @@
       "wingspanM": 60.1,
       "clue": "Longest Dreamliner variant at 68 meters, combining sleek four-pane cockpit windows with chevroned twin engines."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
+      "Category:Boeing 787-10 take offs",
+      "Category:Boeing 787-10 on final approach",
+      "Category:Boeing 787-10 taxiing",
+      "Category:Boeing 787-10 of Singapore Airlines",
       "Category:Boeing 787-10"
     ],
     "photoQuery": "Boeing 787-10"
@@ -933,7 +951,7 @@
       "wingspanM": 28.7,
       "clue": "Compact under-wing-engine regional jet with double-bubble fuselage, pointy nose, and angled wingtip extensions."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Embraer 175"
     ],
@@ -953,11 +971,14 @@
       "wingspanM": 28.7,
       "clue": "Mid-size E-Jet featuring a single overwing exit per side, under-wing CF34 engines, and sharply angled winglets."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
-      "Category:Embraer 190"
+      "Category:Embraer 190",
+      "Category:KLM Cityhopper Embraer 190",
+      "Category:Lufthansa CityLine Embraer 190",
+      "Category:JetBlue Airways Embraer 190"
     ],
-    "photoQuery": "Embraer 190"
+    "photoQuery": "\"Embraer 190\" OR \"ERJ-190\""
   },
   {
     "id": "embraer-e195",
@@ -973,8 +994,12 @@
       "wingspanM": 28.7,
       "clue": "Longest first-generation E-Jet with slender proportions, under-wing turbofans, and a single overwing exit."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
+      "Category:Embraer 195 of Azul Linhas Aéreas Brasileiras",
+      "Category:Embraer 195 landings",
+      "Category:Embraer 195 on final approach",
+      "Category:Embraer 195 of Air Dolomiti",
       "Category:Embraer 195"
     ],
     "photoQuery": "Embraer 195"
@@ -993,11 +1018,13 @@
       "wingspanM": 33.7,
       "clue": "Second-generation E-Jet distinguished by wide high-aspect-ratio raked wings (no winglets) and big geared turbofans."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
-      "Category:Embraer 190-E2"
+      "Category:Embraer 190-E2",
+      "Category:Widerøe Embraer 190-E2",
+      "Category:Helvetic Airways Embraer 190-E2"
     ],
-    "photoQuery": "intitle:E190-E2 filetype:bitmap"
+    "photoQuery": "\"E190-E2\" OR \"Embraer 190-E2\""
   },
   {
     "id": "embraer-erj-145",
@@ -1013,7 +1040,7 @@
       "wingspanM": 20,
       "clue": "Pencil-slim regional jet with rear-mounted engines, a swept T-tail, and twin ventral strakes beneath the tail."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Embraer ERJ-145"
     ],
@@ -1051,7 +1078,7 @@
       "wingspanM": 21.2,
       "clue": "Compact T-tail regional jet derived from the Challenger business jet, sitting very close to the tarmac with winglets."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Bombardier CRJ200"
     ],
@@ -1071,7 +1098,7 @@
       "wingspanM": 23.2,
       "clue": "Stretched T-tail CRJ with leading-edge slats, single overwing exit per side, and rear-mounted CF34 engines."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Bombardier CRJ700"
     ],
@@ -1091,7 +1118,7 @@
       "wingspanM": 24.9,
       "clue": "Long, low-slung T-tail regional jet with two overwing exits per side and rear fuselage-mounted turbofans."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Bombardier CRJ900"
     ],
@@ -1111,11 +1138,11 @@
       "wingspanM": 26.2,
       "clue": "Longest CRJ variant at 39 meters with slender tubular fuselage, two overwing exits, and rear-mounted twin engines."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
-      "Category:Bombardier CRJ1000"
+      "Category:CRJ1000"
     ],
-    "photoQuery": "Bombardier CRJ1000 OR CRJ-1000"
+    "photoQuery": "Bombardier CRJ-1000 OR CRJ1000"
   },
   {
     "id": "atr-42",
@@ -1131,7 +1158,7 @@
       "wingspanM": 24.6,
       "clue": "Compact high-wing T-tail turboprop with main landing gear housed in prominent lower-fuselage sponsor pods."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:ATR 42-500",
       "Category:ATR 42-600",
@@ -1210,12 +1237,13 @@
       "wingspanM": 28.4,
       "clue": "Long, sleek high-wing T-tail turboprop distinguished from the ATR by main landing gear retracting into the engine nacelles."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Bombardier Q400",
-      "Category:De Havilland Canada DHC-8-400"
+      "Category:De Havilland Canada DHC-8-400",
+      "Category:Bombardier Q400 in flight"
     ],
-    "photoQuery": "Dash 8 Q400 OR DHC-8-400"
+    "photoQuery": "intitle:\"Q400\" OR intitle:\"DHC-8-400\" filetype:bitmap"
   },
   {
     "id": "mcdonnell-douglas-md-11",
@@ -1231,12 +1259,13 @@
       "wingspanM": 51.7,
       "clue": "Widebody trijet with a straight-through tail-mounted center engine, distinctive split winglets, and center main gear."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:McDonnell Douglas MD-11F",
-      "Category:McDonnell Douglas MD-11"
+      "Category:McDonnell Douglas MD-11",
+      "Category:McDonnell Douglas MD-11 in flight"
     ],
-    "photoQuery": "McDonnell Douglas MD-11",
+    "photoQuery": "intitle:\"MD-11\" filetype:bitmap",
     "illustration": {
       "title": "File:McDonnell Douglas MD-11 v1.0.png",
       "preset": "scavini-single"
@@ -1256,13 +1285,15 @@
       "wingspanM": 32.8,
       "clue": "'Mad Dog' narrowbody with a remarkably long nose-to-wing fuselage, rear twin engines, and high T-tail."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:McDonnell Douglas MD-82",
       "Category:McDonnell Douglas MD-83",
-      "Category:McDonnell Douglas MD-88"
+      "Category:McDonnell Douglas MD-88",
+      "Category:McDonnell Douglas MD-81",
+      "Category:McDonnell Douglas MD-87"
     ],
-    "photoQuery": "McDonnell Douglas MD-82 OR MD-83",
+    "photoQuery": "intitle:\"MD-82\" OR intitle:\"MD-83\" OR intitle:\"MD-88\" filetype:bitmap",
     "illustration": {
       "title": "File:McDonnell Douglas MD-82 v1.0.png",
       "preset": "custom",
@@ -1296,7 +1327,7 @@
       "wingspanM": 29,
       "clue": "Legendary taildragger with twin radial piston engines, sharply tapered low wings, and rounded aluminum fuselage."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Douglas DC-3"
     ],
@@ -1320,7 +1351,7 @@
       "wingspanM": 47.3,
       "clue": "Widebody trijet distinguished from the DC-10/MD-11 by its S-duct center engine tucked flush inside the aft fuselage."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Lockheed L-1011 TriStar"
     ],
@@ -1369,11 +1400,14 @@
       "wingspanM": 35.8,
       "clue": "Chinese single-aisle twinjet with a clean four-pane curved cockpit windscreen, LEAP-1C engines, and upturned winglets."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
-      "Category:COMAC C919"
+      "Category:COMAC C919",
+      "Category:Comac C919 of China Eastern Airlines",
+      "Category:Comac C919 of Air China",
+      "Category:Comac C919 of China Southern Airlines"
     ],
-    "photoQuery": "intitle:C919 filetype:bitmap"
+    "photoQuery": "COMAC C919"
   },
   {
     "id": "sukhoi-ssj-100",
@@ -1389,7 +1423,7 @@
       "wingspanM": 27.8,
       "clue": "Regional twinjet featuring a noticeably pointed nose, under-wing PowerJet SaM146 engines, and clean straight wingtips."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Sukhoi Superjet 100"
     ],
@@ -1409,7 +1443,7 @@
       "wingspanM": 21.4,
       "clue": "Low-wing twin-turboprop regional airliner with a conventional low horizontal tailplane and upward-angled dihedral wings."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Saab 340B",
       "Category:Saab 340"
@@ -1430,7 +1464,7 @@
       "wingspanM": 9.96,
       "clue": "Agile single-tail fighter with a frameless bubble canopy, blended wing-body strakes, and a chin-mounted air intake."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:General Dynamics F-16 Fighting Falcon in flight",
       "Category:General Dynamics F-16 Fighting Falcon"
@@ -1455,10 +1489,13 @@
       "wingspanM": 13.05,
       "clue": "Heavy twin-engine fighter with two straight vertical tails, squared-off shoulder intakes, and high-mounted cropped-delta wings."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:McDonnell Douglas F-15 Eagle in flight",
-      "Category:McDonnell Douglas F-15C Eagle"
+      "Category:McDonnell Douglas F-15C Eagle in flight",
+      "Category:McDonnell Douglas F-15E Strike Eagle in flight",
+      "Category:McDonnell Douglas F-15C Eagle",
+      "Category:McDonnell Douglas F-15 Eagle"
     ],
     "photoQuery": "F-15 Eagle in flight",
     "illustration": {
@@ -1480,7 +1517,7 @@
       "wingspanM": 13.56,
       "clue": "Twin-engine stealth fighter with diamond-shaped wings, canted twin tails, and rectangular 2D thrust-vectoring nozzles."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Lockheed Martin F-22 Raptor in flight",
       "Category:Lockheed Martin F-22 Raptor"
@@ -1505,7 +1542,7 @@
       "wingspanM": 10.7,
       "clue": "Stocky single-engine stealth fighter with canted twin tails, diverterless side intakes, and a single round serrated nozzle."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Lockheed Martin F-35A Lightning II in flight",
       "Category:Lockheed Martin F-35 Lightning II"
@@ -1526,10 +1563,12 @@
       "wingspanM": 13.62,
       "clue": "Twin-engine naval fighter with long leading-edge extensions (LEX) along the cockpit and outward-canted twin tails."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
+      "Category:McDonnell Douglas F/A-18 Hornet in flight",
       "Category:Boeing F/A-18E/F Super Hornet in flight",
-      "Category:McDonnell Douglas F/A-18 Hornet in flight"
+      "Category:McDonnell Douglas F/A-18C Hornet in flight",
+      "Category:McDonnell Douglas F/A-18 Hornet"
     ],
     "photoQuery": "F/A-18 Hornet in flight",
     "illustration": {
@@ -1551,7 +1590,7 @@
       "wingspanM": 10.9,
       "clue": "French delta-wing twinjet with close-coupled shoulder canards, kidney-shaped side intakes, and a fixed refueling probe."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Dassault Rafale in flight",
       "Category:Dassault Rafale"
@@ -1576,7 +1615,7 @@
       "wingspanM": 10.95,
       "clue": "European delta-wing twinjet distinguished from the Rafale by forward nose-mounted canards and a boxy twin chin intake."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Eurofighter Typhoon in flight",
       "Category:Eurofighter Typhoon"
@@ -1601,7 +1640,7 @@
       "wingspanM": 8.4,
       "clue": "Compact Swedish single-engine delta-canard fighter with rectangular side intakes directly beneath the canard roots."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Saab JAS 39 Gripen in flight",
       "Category:Saab JAS 39 Gripen"
@@ -1626,7 +1665,7 @@
       "wingspanM": 17.53,
       "clue": "'Warthog' with straight low wings, twin high-mounted rear turbofans, twin vertical stabilizers, and a 30mm nose cannon."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Fairchild A-10 Thunderbolt II in flight",
       "Category:Fairchild A-10 Thunderbolt II"
@@ -1651,7 +1690,7 @@
       "wingspanM": 51.75,
       "clue": "Chunky high-wing four-engine military transport with large blended winglets, a high T-tail, and bulging gear sponsons."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Boeing C-17 Globemaster III in flight",
       "Category:Boeing C-17 Globemaster III"
@@ -1676,7 +1715,7 @@
       "wingspanM": 40.4,
       "clue": "Workhorse high-wing four-turboprop airlifter with a conventional low horizontal tail, stubby nose, and rear cargo ramp."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Lockheed C-130J Super Hercules in flight",
       "Category:Lockheed C-130 Hercules in flight"
@@ -1701,7 +1740,7 @@
       "wingspanM": 42.4,
       "clue": "European high-wing military airlifter sporting four massive eight-blade scimitar turboprops and a sweeping T-tail."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Airbus A400M in flight",
       "Category:Airbus A400M"
@@ -1722,7 +1761,7 @@
       "wingspanM": 16.94,
       "clue": "Matte-black titanium Mach 3.2 spy plane with fuselage chines, twin shock-cone nacelles, and inward-canted vertical fins."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Lockheed SR-71 Blackbird in flight",
       "Category:Lockheed SR-71 Blackbird"
@@ -1747,7 +1786,7 @@
       "wingspanM": 30.36,
       "clue": "Signature Gulfstream look featuring eight oversized oval cabin windows per side, rear twin engines, and a swept T-tail."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Gulfstream G650"
     ],
@@ -1767,11 +1806,12 @@
       "wingspanM": 31.7,
       "clue": "Flagship T-tail business jet with 14 tall rounded-rectangle windows per side, swept winglets, and sleek pointed nose."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
-      "Category:Bombardier Global 7500"
+      "Category:Bombardier Global 7500",
+      "Category:Bombardier BD-700-2A12 Global 7500"
     ],
-    "photoQuery": "Bombardier Global 7500",
+    "photoQuery": "\"Global 7500\" OR \"BD-700-2A12\" filetype:bitmap",
     "illustration": {
       "title": "File:Bombardier Global 7500-8000 three views.png",
       "preset": "clean-3view"
@@ -1791,7 +1831,7 @@
       "wingspanM": 19.48,
       "clue": "Near-supersonic Mach 0.935 business jet with sharply swept wings, huge rear nacelles, and a distinctive cruciform T-tail."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Cessna 750 Citation X"
     ],
@@ -1811,7 +1851,7 @@
       "wingspanM": 26.21,
       "clue": "Rare business trijet with an S-duct center engine at the base of the fin, swept blended winglets, and curved cockpit glass."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Dassault Falcon 7X"
     ],
@@ -1831,7 +1871,7 @@
       "wingspanM": 11,
       "clue": "Most produced aircraft in history: high strut-braced wing, fixed tricycle landing gear, and swept vertical tailfin."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Cessna 172 in flight",
       "Category:Cessna 172 Skyhawk"
@@ -1856,7 +1896,7 @@
       "wingspanM": 73.3,
       "clue": "Massive high-wing four-engine freighter with a conventional low horizontal tail, kneeling nose gear, and 24 wheels."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Antonov An-124"
     ],
@@ -1880,7 +1920,7 @@
       "wingspanM": 88.4,
       "clue": "Heaviest aircraft ever built, unmistakably identified by six under-wing turbofans and a huge twin-fin H-tail."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Antonov An-225"
     ],
@@ -1911,7 +1951,7 @@
       "wingspanM": 44.84,
       "clue": "Whale-shaped outsize cargo jet built on the A300 with a lowered cockpit and endplate fins on its horizontal tail."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Airbus Beluga"
     ],
@@ -1935,7 +1975,7 @@
       "wingspanM": 35.8,
       "clue": "Re-engined A320 featuring noticeably larger LEAP-1A or PW1100G turbofans and upturned sharklet wingtips."
     },
-    "targetPhotos": 5,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Airbus A320neo"
     ],
@@ -1955,7 +1995,7 @@
       "wingspanM": 35.8,
       "clue": "Compact 737 Next Generation jet with a single overwing exit per side, blended winglets, and flattened engine inlets."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Boeing 737-700"
     ],
@@ -1975,7 +2015,7 @@
       "wingspanM": 51.9,
       "clue": "Longest 767 variant distinguished by raked wingtips (instead of winglets), a 6.4m fuselage stretch, and 777-style gear."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Boeing 767-400ER"
     ],
@@ -2025,11 +2065,12 @@
       "wingspanM": 28.08,
       "clue": "Dutch T-tail regional jet with rear-mounted Tay engines, a distinctive clamshell tailcone airbrake, and low stance."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
-      "Category:Fokker 100"
+      "Category:Fokker 100",
+      "Category:Fokker 100 in flight"
     ],
-    "photoQuery": "intitle:\"Fokker 100\" filetype:bitmap"
+    "photoQuery": "intitle:\"Fokker 100\" OR intitle:\"F100\" aircraft filetype:bitmap"
   },
   {
     "id": "bae-146",
@@ -2045,7 +2086,7 @@
       "wingspanM": 26.34,
       "clue": "'Whisperjet' unmistakable for its high-mounted wings carrying four small turbofans, high T-tail, and split tail airbrake."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:BAe 146",
       "Category:Avro RJ85",
@@ -2071,7 +2112,7 @@
       "wingspanM": 37.55,
       "clue": "Soviet T-tail trijet distinguished from the 727 by sharper wing sweep, wing pods housing six-wheel main bogies, and droop."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Tupolev Tu-154M",
       "Category:Tupolev Tu-154"
@@ -2096,7 +2137,7 @@
       "wingspanM": 60.11,
       "clue": "Russian widebody quadjet with tall vertical winglets, a short stout fuselage, and a four-wheel center main landing gear."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Ilyushin Il-96-300",
       "Category:Ilyushin Il-96"
@@ -2117,7 +2158,7 @@
       "wingspanM": 50.4,
       "clue": "Classic widebody trijet with a straight-through tail-mounted center engine and plain straight wingtips (no winglets)."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:McDonnell Douglas DC-10-30",
       "Category:McDonnell Douglas DC-10"
@@ -2142,7 +2183,7 @@
       "wingspanM": 16.28,
       "clue": "Swiss single-engine turboprop featuring a long pointed nose, swept T-tail, upturned winglets, and aft cargo door."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Pilatus PC-12"
     ],
@@ -2162,12 +2203,13 @@
       "wingspanM": 17.65,
       "clue": "Flagship twin-turboprop with a high T-tail, low wings with upturned winglets, and two extra cabin windows over the 200."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Beechcraft King Air 350",
+      "Category:Beechcraft B300 Super King Air 350",
       "Category:Beechcraft Super King Air"
     ],
-    "photoQuery": "intitle:\"King Air 350\" filetype:bitmap"
+    "photoQuery": "\"King Air 350\" OR \"B300\" Beechcraft filetype:bitmap"
   },
   {
     "id": "dassault-mirage-2000",
@@ -2183,7 +2225,7 @@
       "wingspanM": 9.13,
       "clue": "Pure tailless French delta-wing fighter with no canards, semicircular shock-cone side intakes, and a single swept fin."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Dassault Mirage 2000 in flight",
       "Category:Dassault Mirage 2000"
@@ -2204,12 +2246,18 @@
       "wingspanM": 19.55,
       "clue": "Iconic twin-engine naval fighter with variable-geometry swing wings, widely spaced engines, and twin canted tailfins."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Grumman F-14 Tomcat in flight",
+      "Category:Grumman F-14A Tomcat in flight",
+      "Category:Grumman F-14D Tomcat in flight",
       "Category:Grumman F-14 Tomcat"
     ],
-    "photoQuery": "intitle:\"F-14\" Tomcat filetype:bitmap"
+    "photoQuery": "intitle:\"F-14\" Tomcat in flight filetype:bitmap",
+    "illustration": {
+      "title": "File:Grumman F-14 Tomcat.png",
+      "preset": "clean-3view"
+    }
   },
   {
     "id": "northrop-b-2-spirit",
@@ -2225,7 +2273,7 @@
       "wingspanM": 52.4,
       "clue": "Unmistakable charcoal-black flying wing with zero vertical tail, sawtooth trailing edge, and top-mounted stealth intakes."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Northrop Grumman B-2 Spirit in flight",
       "Category:Northrop Grumman B-2 Spirit"
@@ -2250,7 +2298,7 @@
       "wingspanM": 56.4,
       "clue": "Legendary heavy bomber with eight turbofans grouped in four twin pods under drooping swept wings and outrigger tip wheels."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Boeing B-52H Stratofortress in flight",
       "Category:Boeing B-52 Stratofortress in flight"
@@ -2275,7 +2323,7 @@
       "wingspanM": 31.4,
       "clue": "'Dragon Lady' jet glider with enormously long, straight high-aspect-ratio wings, matte-black finish, and bicycle landing gear."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Lockheed U-2 in flight",
       "Category:Lockheed U-2"
@@ -2300,7 +2348,7 @@
       "wingspanM": 14,
       "clue": "Distinctive tiltrotor combining two massive wingtip-mounted pivoting proprotors with a twin-fin H-tail and rear ramp."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 6,
     "photoCategories": [
       "Category:Bell-Boeing V-22 Osprey in flight",
       "Category:Bell-Boeing V-22 Osprey"
@@ -2321,7 +2369,7 @@
       "wingspanM": 11.23,
       "clue": "British icon instantly recognized by its graceful elliptical wings, slender inline-engine nose, and rounded vertical tail."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:Supermarine Spitfire in flight",
       "Category:Supermarine Spitfire"
@@ -2346,7 +2394,7 @@
       "wingspanM": 11.28,
       "clue": "Classic WWII fighter featuring a prominent ventral belly radiator scoop, straight laminar-flow wings, and bubble canopy."
     },
-    "targetPhotos": 4,
+    "targetPhotos": 5,
     "photoCategories": [
       "Category:North American P-51 Mustang in flight",
       "Category:North American P-51D Mustang"
@@ -2354,6 +2402,334 @@
     "photoQuery": "intitle:\"P-51\" Mustang filetype:bitmap",
     "illustration": {
       "title": "File:Mustang Mk. III 3-view drawing.svg",
+      "preset": "clean-3view"
+    }
+  },
+  {
+    "id": "airbus-beluga-xl",
+    "icao": "A337",
+    "manufacturer": "Airbus",
+    "family": "Airbus A330",
+    "model": "Airbus BelugaXL",
+    "category": "cargo",
+    "size": "widebody",
+    "facts": {
+      "firstFlight": 2018,
+      "role": "Outsize super-transporter cargo aircraft",
+      "wingspanM": 60.3,
+      "clue": "Smiling whale livery on a massive bulbous upper fuselage built from the A330-200F with a lowered cockpit and tailfin endplates."
+    },
+    "targetPhotos": 6,
+    "photoCategories": [
+      "Category:Airbus A330-743L Beluga XL",
+      "Category:F-WBXL (aircraft)",
+      "Category:F-GXLG (aircraft)",
+      "Category:F-GXLH (aircraft)",
+      "Category:F-GXLI (aircraft)",
+      "Category:F-GXLJ (aircraft)",
+      "Category:F-GXLN (aircraft)",
+      "Category:F-GXLO (aircraft)"
+    ],
+    "photoQuery": "\"BelugaXL\" OR \"Beluga XL\" OR \"A330-743L\""
+  },
+  {
+    "id": "boeing-747-dreamlifter",
+    "icao": "BLCF",
+    "manufacturer": "Boeing",
+    "family": "Boeing 747",
+    "model": "Boeing 747 Dreamlifter",
+    "category": "cargo",
+    "size": "widebody",
+    "facts": {
+      "firstFlight": 2006,
+      "role": "Outsize widebody aerospace freighter",
+      "wingspanM": 64.4,
+      "clue": "Heavily modified 747-400 with a swollen cylindrical mid-fuselage and swing-tail hinge built to transport 787 wing sections."
+    },
+    "targetPhotos": 6,
+    "photoCategories": [
+      "Category:Boeing 747 Large Cargo Freighter",
+      "Category:Boeing 747 Large Cargo Freighter landings",
+      "Category:Boeing 747 Large Cargo Freighter take offs"
+    ],
+    "photoQuery": "\"Dreamlifter\" OR \"747-409(LCF)\" OR \"Large Cargo Freighter\""
+  },
+  {
+    "id": "ilyushin-il-76",
+    "icao": "IL76",
+    "manufacturer": "Ilyushin",
+    "family": "Ilyushin Il-76",
+    "model": "Ilyushin Il-76",
+    "category": "cargo",
+    "size": "widebody",
+    "facts": {
+      "firstFlight": 1971,
+      "role": "Four-engine strategic & commercial freighter",
+      "wingspanM": 50.5,
+      "clue": "High-wing four-jet freighter with a tall T-tail, glazed lower navigator nose, and multi-wheel rough-field landing gear."
+    },
+    "targetPhotos": 6,
+    "photoCategories": [
+      "Category:Ilyushin Il-76"
+    ],
+    "photoQuery": "\"Ilyushin Il-76\" OR \"Il-76TD\" OR \"Il-76MD\""
+  },
+  {
+    "id": "dhc-6-twin-otter",
+    "icao": "DHC6",
+    "manufacturer": "De Havilland Canada",
+    "family": "DHC-6 Twin Otter",
+    "model": "De Havilland DHC-6 Twin Otter",
+    "category": "commercial",
+    "size": "regional",
+    "facts": {
+      "firstFlight": 1965,
+      "role": "STOL twin-turboprop commuter & utility aircraft",
+      "wingspanM": 19.8,
+      "clue": "Rugged high-wing twin turboprop with wing struts, fixed tricycle gear (or floats), and a boxy rectangular fuselage."
+    },
+    "targetPhotos": 5,
+    "photoCategories": [
+      "Category:De Havilland Canada DHC-6 Twin Otter"
+    ],
+    "photoQuery": "\"DHC-6\" \"Twin Otter\"",
+    "illustration": {
+      "title": "File:De Havilland Canada UV-18A Twin Otter 3-view line drawing.png",
+      "preset": "clean-3view"
+    }
+  },
+  {
+    "id": "fokker-50",
+    "icao": "F50",
+    "manufacturer": "Fokker",
+    "family": "Fokker 50",
+    "model": "Fokker 50",
+    "category": "commercial",
+    "size": "regional",
+    "facts": {
+      "firstFlight": 1985,
+      "role": "Short-haul twin-turboprop regional airliner",
+      "wingspanM": 29,
+      "clue": "High-wing regional turboprop with six-blade propellers, sleek pointed nose, and low-set horizontal tailplane."
+    },
+    "targetPhotos": 6,
+    "photoCategories": [
+      "Category:Fokker 50"
+    ],
+    "photoQuery": "\"Fokker 50\" aircraft"
+  },
+  {
+    "id": "sud-aviation-caravelle",
+    "icao": "S210",
+    "manufacturer": "Sud Aviation",
+    "family": "Sud Aviation Caravelle",
+    "model": "Sud Aviation Caravelle",
+    "category": "historic",
+    "size": "narrowbody",
+    "facts": {
+      "firstFlight": 1955,
+      "role": "Short-to-medium-range pioneering jetliner",
+      "wingspanM": 34.3,
+      "clue": "World's first rear-engined jet airliner with a clean swept wing, cruciform tail, and signature rounded-triangle cabin windows."
+    },
+    "targetPhotos": 5,
+    "photoCategories": [
+      "Category:Sud Aviation Caravelle"
+    ],
+    "photoQuery": "\"Sud Aviation Caravelle\" OR \"SE-210 Caravelle\"",
+    "illustration": {
+      "title": "File:Sud Aviation SE 210 Caravelle v1.0.png",
+      "preset": "custom",
+      "masks": [
+        {
+          "x": 0.48,
+          "y": 0.72,
+          "w": 0.52,
+          "h": 0.28
+        }
+      ],
+      "crop": {
+        "x": 0.012,
+        "y": 0.012,
+        "w": 0.976,
+        "h": 0.976
+      }
+    }
+  },
+  {
+    "id": "cessna-208-caravan",
+    "icao": "C208",
+    "manufacturer": "Cessna",
+    "family": "Cessna 208",
+    "model": "Cessna 208 Caravan",
+    "category": "business",
+    "size": "light",
+    "facts": {
+      "firstFlight": 1982,
+      "role": "Single-engine utility & feeder turboprop",
+      "wingspanM": 15.88,
+      "clue": "Strut-braced high-wing single turboprop with fixed landing gear, squared windows, and often a large ventral cargo pod."
+    },
+    "targetPhotos": 6,
+    "photoCategories": [
+      "Category:Cessna 208B Grand Caravan",
+      "Category:Cessna 208 Caravan"
+    ],
+    "photoQuery": "\"Cessna 208\" Caravan"
+  },
+  {
+    "id": "lockheed-c-5-galaxy",
+    "icao": "C5M",
+    "manufacturer": "Lockheed",
+    "family": "Lockheed C-5",
+    "model": "Lockheed C-5 Galaxy",
+    "category": "military",
+    "size": "widebody",
+    "facts": {
+      "firstFlight": 1968,
+      "role": "Heavy strategic military airlifter",
+      "wingspanM": 67.89,
+      "clue": "Colossal high-wing four-engine transport with a drooping anhedral wing, towering T-tail, and visor-hinged nose cargo door."
+    },
+    "targetPhotos": 5,
+    "photoCategories": [
+      "Category:Lockheed C-5 Galaxy in flight",
+      "Category:Lockheed C-5 Galaxy"
+    ],
+    "photoQuery": "\"C-5 Galaxy\" OR \"C-5M Super Galaxy\"",
+    "illustration": {
+      "title": "File:Lockheed C-5 Galaxy 3-view line drawing.jpg",
+      "preset": "custom",
+      "masks": [
+        {
+          "x": 0.02,
+          "y": 0.44,
+          "w": 0.39,
+          "h": 0.16
+        }
+      ]
+    }
+  },
+  {
+    "id": "rockwell-b-1-lancer",
+    "icao": "B1",
+    "manufacturer": "Rockwell",
+    "family": "B-1 Lancer",
+    "model": "Rockwell B-1 Lancer",
+    "category": "military",
+    "size": "widebody",
+    "facts": {
+      "firstFlight": 1974,
+      "role": "Supersonic variable-sweep heavy bomber",
+      "wingspanM": 41.8,
+      "clue": "Sleek blended-wing supersonic bomber with swing wings, four engines paired in twin under-wing boxes, and small nose canard vanes."
+    },
+    "targetPhotos": 5,
+    "photoCategories": [
+      "Category:Rockwell B-1 Lancer in flight",
+      "Category:Rockwell B-1 Lancer"
+    ],
+    "photoQuery": "\"B-1B Lancer\" OR \"B-1 Lancer\"",
+    "illustration": {
+      "title": "File:Rockwell B-1B Lancer 3-view line drawing.png",
+      "preset": "clean-3view"
+    }
+  },
+  {
+    "id": "mikoyan-mig-29",
+    "icao": "MG29",
+    "manufacturer": "Mikoyan",
+    "family": "MiG-29",
+    "model": "Mikoyan MiG-29 Fulcrum",
+    "category": "military",
+    "size": "tactical",
+    "facts": {
+      "firstFlight": 1977,
+      "role": "Twin-engine air superiority fighter",
+      "wingspanM": 11.36,
+      "clue": "Agile twin-tail fighter with wide lifting fuselage, underslung box intakes, and pronounced leading-edge root extensions."
+    },
+    "targetPhotos": 5,
+    "photoCategories": [
+      "Category:Mikoyan MiG-29"
+    ],
+    "photoQuery": "\"MiG-29\" aircraft OR flight",
+    "illustration": {
+      "title": "File:Mikoyan MiG-29 3-view line drawing.png",
+      "preset": "clean-3view"
+    }
+  },
+  {
+    "id": "sukhoi-su-27",
+    "icao": "SU27",
+    "manufacturer": "Sukhoi",
+    "family": "Sukhoi Su-27",
+    "model": "Sukhoi Su-27 Flanker",
+    "category": "military",
+    "size": "tactical",
+    "facts": {
+      "firstFlight": 1977,
+      "role": "Long-range twin-engine air superiority fighter",
+      "wingspanM": 14.7,
+      "clue": "Large, graceful twin-engine fighter with a drooping swan-neck nose, twin vertical fins, and a prominent central tail sting."
+    },
+    "targetPhotos": 5,
+    "photoCategories": [
+      "Category:Sukhoi Su-27 in flight",
+      "Category:Sukhoi Su-27"
+    ],
+    "photoQuery": "\"Su-27\" Flanker",
+    "illustration": {
+      "title": "File:Sukhoi Su-27 3-view line drawing.svg",
+      "preset": "clean-3view"
+    }
+  },
+  {
+    "id": "mcdonnell-douglas-f-4-phantom",
+    "icao": "F4",
+    "manufacturer": "McDonnell Douglas",
+    "family": "F-4 Phantom II",
+    "model": "McDonnell Douglas F-4 Phantom II",
+    "category": "military",
+    "size": "tactical",
+    "facts": {
+      "firstFlight": 1958,
+      "role": "Supersonic tandem-seat fighter-bomber",
+      "wingspanM": 11.7,
+      "clue": "Unmistakable upturned outer wingtips (dihedral), sharply drooping anhedral tailplane, and twin side-mounted splitter-plate intakes."
+    },
+    "targetPhotos": 5,
+    "photoCategories": [
+      "Category:F-4 Phantom II in flight",
+      "Category:McDonnell Douglas F-4 Phantom II"
+    ],
+    "photoQuery": "\"F-4\" \"Phantom II\" aircraft",
+    "illustration": {
+      "title": "File:McDonnell Douglas F-4E Phantom II 3-view line drawing.svg",
+      "preset": "clean-3view"
+    }
+  },
+  {
+    "id": "boeing-b-17-flying-fortress",
+    "icao": "B17",
+    "manufacturer": "Boeing",
+    "family": "B-17 Flying Fortress",
+    "model": "Boeing B-17 Flying Fortress",
+    "category": "historic",
+    "size": "tactical",
+    "facts": {
+      "firstFlight": 1935,
+      "role": "WWII four-engine heavy bomber",
+      "wingspanM": 31.62,
+      "clue": "Iconic WWII taildragger bomber with four radial piston engines, glazed nose, and a sweeping dorsal fin leading into a tall curved tail."
+    },
+    "targetPhotos": 5,
+    "photoCategories": [
+      "Category:Boeing B-17 Flying Fortress"
+    ],
+    "photoQuery": "\"B-17\" \"Flying Fortress\"",
+    "illustration": {
+      "title": "File:Boeing B-17G Flying Fortress 3-view line drawing.svg",
       "preset": "clean-3view"
     }
   }
