@@ -32,7 +32,7 @@ const PHOTOS_DIR = path.join(ROOT, "public", "media", "photos");
 const ILLUS_DIR = path.join(ROOT, "public", "media", "illustrations");
 
 const USER_AGENT =
-  "PlaneguesserMediaBuilder/1.0 (https://planeguesser.com; contact@planeguesser.com)";
+  "PlaneguesserMediaBuilder/1.0 (https://github.com/Baptiste-Demoulin/planeguesser)";
 
 // Strict commercial license whitelist (matches validate-data.mjs)
 const LICENSE_WHITELIST = new Map([
