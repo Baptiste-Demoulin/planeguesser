@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Planeguesser">
+  <rect width="64" height="64" rx="10" fill="#0E1318" />
+  <rect x="2" y="2" width="60" height="60" rx="8" fill="none" stroke="#2B3542" stroke-width="2" />
+  <!-- Amber avionics corner reticle brackets -->
+  <path d="M12 20V12H20M44 12H52V20M52 44V52H44M20 52H12V44" fill="none" stroke="#E5A024" stroke-width="2.5" stroke-linecap="square" />
+  <!-- Subtle cardinal ticks -->
+  <path d="M32 7V11M32 53V57M7 32H11M53 32H57" stroke="#586575" stroke-width="2" stroke-linecap="square" />
+  <!-- Minimalist flat top-down aircraft silhouette -->
+  <path d="M32 14L35.2 26.5L49 34.5V38.5L35.2 34.8L34.5 45.5L40.5 49.5V52.5L32 50.2L23.5 52.5V49.5L29.5 45.5L28.8 34.8L15 38.5V34.5L28.8 26.5Z" fill="#E6EAEF" />
+  <!-- Center avionics pip -->
+  <circle cx="32" cy="31" r="2" fill="#E5A024" />
+</svg>

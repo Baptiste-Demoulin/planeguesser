@@ -1,0 +1,31 @@
+{
+  "name": "planeguesser",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aircraft identification game with cockpit avionics aesthetics and open-licensed media.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "fetch:media": "node scripts/fetch-media.mjs",
+    "validate:data": "node scripts/validate-data.mjs",
+    "review:media": "node scripts/review-media.mjs",
+    "prune:media": "node scripts/prune-rejected.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/ibm-plex-sans": "^5.2.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.14.0",
+    "sharp": "^0.33.5",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vitest": "^3.1.0"
+  }
+}

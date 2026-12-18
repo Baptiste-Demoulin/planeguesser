@@ -1,0 +1,9 @@
+# Authorized Digital Sellers (ads.txt) for planeguesser.com
+#
+# SETUP INSTRUCTIONS:
+# 1. Once your Google AdSense account is approved, replace pub-0000000000000000
+#    below with your real AdSense Publisher ID (without the "ca-" prefix).
+# 2. Uncomment the line below and redeploy to Cloudflare Pages.
+# 3. Verify at https://planeguesser.com/ads.txt
+#
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
