@@ -7,7 +7,7 @@
     {
       "binding": "DB",
       "database_name": "planeguesser-stats",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "eff5d2cb-a4d5-4f33-9107-55d1d18db820",
       "migrations_dir": "migrations"
     }
   ]
